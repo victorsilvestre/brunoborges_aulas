@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Victor Silvestre\\\\Desktop\\\\brunoborges_aulas\" -Recurse -Force)",
+      "Bash(Select-Object FullName, PSIsContainer)",
+      "Bash(Sort-Object FullName)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(find \"c:\\\\\\\\Users\\\\\\\\Victor Silvestre\\\\\\\\Desktop\\\\\\\\brunoborges_aulas\" -type f -o -type d)",
+      "Bash(find \"c:\\\\\\\\Users\\\\\\\\Victor Silvestre\\\\\\\\Desktop\\\\\\\\brunoborges_aulas\" -type f)",
+      "Bash(find \"c:\\\\\\\\Users\\\\\\\\Victor Silvestre\\\\\\\\Desktop\\\\\\\\brunoborges_aulas\" -type d)",
+      "Bash(find \"c:\\\\\\\\Users\\\\\\\\Victor Silvestre\\\\\\\\Desktop\\\\\\\\brunoborges_aulas\" -type f -name \"README*\" -o -name \"*.md\" -o -name \"*.json\" -o -name \"*.txt\")",
+      "Bash(ls -lh \"c:\\\\\\\\Users\\\\\\\\Victor Silvestre\\\\\\\\Desktop\\\\\\\\brunoborges_aulas\"/*.txt)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Victor Silvestre\\\\Desktop\\\\brunoborges_aulas\" -Recurse -Directory)",
+      "Bash(Select-Object FullName)",
+      "Bash(Get-Content \"c:\\\\Users\\\\Victor Silvestre\\\\Desktop\\\\brunoborges_aulas\\\\05_Gerenciamento_de_Risco\\\\Aula 7.1 - Gerencimento de Risco.txt\")",
+      "Bash(Measure-Object -Line)",
+      "PowerShell(\\(Get-Content \"c:\\\\Users\\\\Victor Silvestre\\\\Desktop\\\\brunoborges_aulas\\\\05_Gerenciamento_de_Risco\\\\Aula 7.1 - Gerencimento de Risco.txt\"\\).Count)",
+      "PowerShell(\\(Get-Content \"c:\\\\Users\\\\Victor Silvestre\\\\Desktop\\\\brunoborges_aulas\\\\06_Operando_na_Pratica\\\\Aula 6 - Entrando e Saindo nos Alvo.txt\"\\).Count; \\(Get-Content \"c:\\\\Users\\\\Victor Silvestre\\\\Desktop\\\\brunoborges_aulas\\\\06_Operando_na_Pratica\\\\Aula 8 - Entrando e Saindo nos Alvos II.txt\"\\).Count; \\(Get-Content \"c:\\\\Users\\\\Victor Silvestre\\\\Desktop\\\\brunoborges_aulas\\\\06_Operando_na_Pratica\\\\Aula 16 - Scalpers.txt\"\\).Count; \\(Get-Content \"c:\\\\Users\\\\Victor Silvestre\\\\Desktop\\\\brunoborges_aulas\\\\06_Operando_na_Pratica\\\\Aula 17 - Scalpers Certeiros.txt\"\\).Count)",
+      "Bash(Remove-Item \"c:\\\\Users\\\\Victor Silvestre\\\\Desktop\\\\brunoborges_aulas\\\\PROJETO.md\")"
+    ]
+  }
+}

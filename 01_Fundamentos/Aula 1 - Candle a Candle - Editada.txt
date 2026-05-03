@@ -1,0 +1,382 @@
+### Introdução ao Estudo Candle a Candle
+
+Nesta primeira aula, vou falar especificamente sobre a leitura "candle a candle" e as obrigações de cada candle. Hoje, o foco será apenas nisso. Se alguém tiver dúvida, é só levantar a mão que eu respondo.
+
+"Bruno, você vai falar também sobre regiões ou apenas sobre candles?
+
+Só sobre candles. A abordagem com regiões entra em outra aula. Nosso foco agora é exclusivamente na leitura individual e sequencial dos candles.
+
+### A Importância das Informações de Cada Candle
+
+Cada candle transmite quatro informações principais: abertura, fechamento, máxima e mínima. As cores (verde ou vermelho) são menos relevantes, porém nos diz de qual lado o candle começou e em qual lado ele finalizou. O que realmente importa é a relação entre esses quatro pontos. Num candle de alta (verde), a abertura está na parte inferior e o fechamento na superior. No candle de baixa (geralmente vermelho), isso se inverte.
+
+Essas informações se aplicam a qualquer tempo gráfico — seja 1 minuto, 2, 5, 15, 1 hora, diário, semanal, etc. O importante é entender que todo candle apresenta essas quatro informações.
+
+### Abertura, Fechamento, Máxima e Mínima
+
+Vou desenhar os candles aqui na tela como reforço. Reparem que o corpo do candle é a região entre abertura e fechamento, e os pavios representam a máxima e a mínima daquele candle. 
+
+Ou seja:
+- A máxima do candle é o maior valor exato que o candle realizou naquele período. 
+- A mínima é o menor valor exato que o candle realizou naquele período. 
+- A abertura é o preço exato em que aquele candle iniciou.
+- O fechamento é o preço exato em que aquele candle finalizou.
+
+Se o preço de fechamento for maior do que o preço de abertura, este é um candle de alta (geralmente verde).
+Se o preço de fechamento for menor do que o preço de abertura, este é um candle de baixa (geralmente vermelho).
+Se o preço de fechamento for igual ao preço de abertura, este é um candle de indecisão, também chamado de Doji (geralmente cinza)
+
+Considerando a didática do operacional, mais focada em day trade, iremos trabalhar com gráficos intradiários de minutos. Portanto, é importante observar que não existirá gap entre um candle o seu anterior. A abertura do candle seguinte será igual ao fechamento do candle anterior, pois é um mercado contínuo e sem intervalo de tempo entre as negociações, que formariam os gaps.
+
+### Conceito de Rompimento
+
+Rompimento acontece quando o corpo do candle (entre abertura e fechamento, desconsiderando pavios) fecha acima da máxima anterior ou abaixo da mínima anterior. Isso indica possível continuidade na direção do rompimento.
+
+Precisamos analisar o fechamento do candle em relação às máximas e às mínimas anteriores. Se o fechamento do candle for maior que a máxima anterior, houve um rompimento de máxima. Se o fechamento do candle for menor que a mínima anterior, houve um rompimento de mínima. 
+
+Independentemente da cor do candle, se ele fechar acima da máxima anterior, temos um sinal de força compradora. Se fechar abaixo da mínima anterior, força vendedora. Por isso, o rompimento de máxima ou mínima é uma das informações mais relevantes que analiso.
+
+### Fundamentos da Tendência com Base na Teoria de Dow
+
+Segundo a Teoria de Dow, uma tendência de alta se caracteriza por topos e fundos ascendentes, enquanto uma tendência de baixa apresenta topos e fundos descendentes. Quando temos candles rompendo máximas anteriores, temos maior probabilidade de continuidade da alta. Quando temos candles rompendo mínimas anteriores, temos maior probabilidade de continuidade de baixa. 
+
+### Rompimento com Confirmação em Três Candles
+
+Para validar uma tendência de alta ou baixa, costumo usar a leitura em três candles:
+
+- **Candle 1:** O primeiro candle. Ele é o candle de início da análise, portanto o candle de referência.
+    
+- **Candle 2:** O segundo candle. Ele é o candle imediatamente posterior ao candle 1. Ele é um candle neutro ou um candle de pullback. Ele pode continuar o movimento do primeiro candle ou realizar um movimento correção de correção.
+    
+- **Candle 3:** O terceiro candle. Ele é o candle seguinte ao candle 2. Ele possui a obrigação de romper a máxima (em uma tendência de alta) ou a mínima (em uma tendência de baixa) do primeiro candle, o candle 1.
+    
+
+Em uma tendência de alta, se o terceiro candle romper a máxima do primeiro, é sinal de que a tendência está se mantendo.  O candle 3 pode, inclusive, romper também a máxima do candle 2. O que demonstra uma força ainda maior na tendência de alta.
+
+Em uma tendência de baixa, se o terceiro candle romper a mínima do primeiro, é sinal de que a tendência está se mantendo.  O candle 3 pode, inclusive, romper também a mínima do candle 2. O que demonstra uma força ainda maior na tendência de baixa.
+
+Após um rompimento, o candle que realizou o rompimento se torna o primeiro candle da analise. O candle seguinte à ele é um candle neutro ou de pullback, e o candle seguinte a esse o terceiro. Novamente, para a tendência se manter, o candle 3 tem a obrigação de romper, ou seja, fechar acima (tendência de alta) ou abaixo (tendência de baixa), o candle 1.
+
+Esse tipo de leitura não me foi ensinado por meus primeiros mentores, que focavam apenas em Fibonacci e marcações. Só depois, com estudo próprio, consegui entender por que eu deveria entrar ou sair de uma operação. Isso mudou totalmente minha leitura de mercado.
+
+Portanto, entendam que para qualquer tendência ser confirmada, o rompimento precisa ser feito pelo corpo do candle, ou seja, o fechamento do candle em relação à máxima ou mínima dos candles anteriores, de acordo com a tendência. Isso deve acontecer seguindo uma estrutura lógica e sequencial. Essa é a base do nosso operacional.
+
+### Regra da Paridade dos Candles e Rompimentos em Série
+
+Deixa eu colocar aqui a setinha: Nesse exemplo de tendência de baixa, o terceiro candle é obrigado a fechar abaixo da mínima do primeiro. Se ele romper, passa a ser o novo primeiro candle, ou o candle 1. O segundo candle, por sua vez, é neutro, e o terceiro precisa romper a mínima do primeiro. Esse ciclo segue com: primeiro, segundo, terceiro — e o processo se repete.
+
+Para facilitar a leitura do operacional, identifiquei a Regra de Paridade dos Candles. Se em uma tendência de alta, o candle 3 tem a obrigação de romper a máxima do candle 1. Isso é a mesma coisa do que dizer que os candles ímpares devem romper os candles ímpares, e os candles pares devem romper os candles pares.
+
+Par é aquele número que dividido por 2 forma um resultado de número inteiro, sem casa decimal. Portanto, 2, 4, 6, 8, 10, 12... e por aí vai, são números pares. Ímpar é aquele número que ao ser dividido pelo número 2 forma um número decimal. Portanto, 1, 3, 5, 7, 9, 11... e por aí vai, são números ímpares.
+
+Candle de número 44 é par, pois 44 dividido por 2 é igual a 22, portanto um número inteiro. Dentro do nosso operacional, seguindo a Regra de Paridade dos Candles, a obrigação do candle 44 é romper o candle 42.
+
+Observem que cada cada candle possui o seu próprio número dentro um gráfico de candlestick, com relação à sequência daquele timeframe. Nesse exemplo, considerando uma tendência de alta, o candle de número 42 rompeu a máxima do candle 41. Ou seja, para a nossa análise, o candle de número 42 é o candle 1, ou primeiro candle visto que ele realizou o rompimento de máxima anterior. O candle de número 43 é o candle 2, um candle neutro. E o candle de número 44 é candle 3, que possui a obrigação de romper a máxima do candle de número 42, o candle 1. 
+
+Esse rompimento é uma obrigação para que a tendência de alta se mantenha. Portanto, aplicando a Regra da Paridade dos Candles, o candle 44 que é par, precisa romper a máxima do candle 42 que também é par. Daí, temos: Rompimentos de Par com Par, e Rompimentos de Ímpar com Ímpar.
+
+Se o candle 1 rompeu a mínima do candle anterior, isso demonstra uma tendência de baixa. Portanto, o candle 3 precisa romper a mínima do primeiro candle. Se o candle 1 rompeu a máxima do candle anterior, isso demonstra uma tendência de alta. Portanto, o candle 3 precisa romper a máxima do primeiro candle.
+
+"Bruno, e a lateralização?"
+
+Entenda que só existem duas tendências: alta e baixa. Mesmo em mercado lateral, há uma acumulação, que serve para gerar uma explosão futura — seja pra cima ou pra baixo. Isso vai depender da região onde o preço está e da tendência anterior. Pode ser um pullback para continuação do movimento, ou pode ser uma reversão.
+
+Guardem isso: para que uma tendência de alta seja confirmada, o terceiro candle precisa romper o primeiro. Essa lógica será mostrada mais à frente no gráfico. O candle que está ativo nesse exato momento é sempre o terceiro em relação aos dois anteriores. Ou seja, o candle que está trabalhando, que ainda não fechou, será sempre o terceiro candle da nossa análise.
+
+Deixe-me desenhar para ilustrar. O candle atual é sempre o terceiro em relação aos dois anteriores, facilitando a leitura de quem está começando.
+
+### Gaps e Candle Invisível
+
+"Bruno, quando o mercado abre com gap, especialmente um gap grande, como mil pontos, podemos considerar que há um candle invisível? E esse primeiro candle do dia seria neutro?"
+
+O gap pode ser considerado um candle invisível. Portanto, o primeiro candle do dia, após o gap pode ser considerado um candle neutro. E o terceiro candle do dia, o candle de continuação do movimento com obrigação de romper o primeiro candle. Porém, precisamos analisar com mais calma e cuidado o gap, pois ele irá depender da região em ocorre, e o que de fato o candle invisível está fazendo. 
+
+O gap pode abrir dando alvo em uma região de topo e fundo ou 50%, como iremos ver mais pra frente, ou então abrir rompendo topos ou fundos anteriores. Esses cenários precisam de uma análise maior, que iremos estudar ainda.
+
+### Estrutura Padrão: Par e Ímpar
+
+Seguindo a Regra da Paridade dos Candles, considerando uma tendência de alta nesse exemplo, temos a seguinte estrutura:
+
+- **Candle 1:** ponto inicial da análise, nossa referência
+    
+- **Candle 2:** neutro (não possui uma obrigação definida nesse exemplo)
+    
+- **Candle 3:** ímpar — precisa fechar acima da máxima do candle 1 (romper)
+    
+- **Candle 4:** par — precisa fechar acima da máxima do candle 2 (romper)
+    
+- **Candle 5:** ímpar — precisa fechar acima da máxima do candle 3 (romper)
+    
+- **Candle 6:** par — precisa fechar acima da máxima do candle 4 (romper)
+    
+- **Candle 7:** ímpar — precisa fechar acima da máxima do candle 5 (romper)
+    
+
+Nesse exemplo, o candle 3 ao romper a máxima do candle 1, cumprindo a sua obrigação, rompe também a máxima do candle 2, que não era sua obrigação, demonstrando força na tendência de alta. Agora, o candle 4 precisa fechar acima da máxima do candle 2. E assim por diante: par com par, ímpar com ímpar.
+
+Estamos costurando uma estrutura de tendência com base em paridade. Depois de muitos estudos, identifiquei essa lógica, e ela foi o divisor de águas na minha consistência. Acertando mais de 90% das projeções em backtests, ganhei confiança para operar ao vivo e alcançar resultados consistentes.
+
+### Rompimentos, Obrigações e Falhas na Tendência
+
+"Se o candle cinco ou três rompe a máxima e a mínima?"
+
+Não tem como um candle romper a máxima e a mínima do candle referência ao mesmo tempo. Como o rompimento é caracterizado pelo fechamento do candle, em relação à sua paridade. Ou ele vai romper a máxima, ou ele vai romper a mínima.
+
+Ele não consegue fazer as duas coisas ao mesmo tempo. Pode até abrir acima e fechar abaixo ou o contrário, mas não vai fechar ao mesmo tempo nos dois extremos.
+
+### Validação de Rompimento e Corpo do Candle
+
+No gráfico, a única coisa que me interessa é: o candle está rompendo a máxima ou está rompendo a mínima? Essa é a única informação que importa. Ou seja, me interessa saber se o fechamento do candle está acima da máxima ou abaixo da mínima anterior. 
+
+Não interessa pra gente se a máxima do candle está menor do que o anterior, ou se a mínima do candle está maior do que a anterior. O ponto mais importante da nossa analise é com relação onde o candle irá fechar. Se ele irá fechar acima de máximas, ou abaixo de mínimas. A informação que vale ouro é se o candle está fechando acima da última máxima ou abaixo da última mínima.
+
+Se, por exemplo, o candle quatro, que é  par, só precisa fechar acima do candle dois. Cumpriu isso, cumpriu a obrigação. Se ele também rompeu a máxima do candle três, ótimo, mas a obrigação mesmo era com o candle par anterior.
+
+"Se o candle três fechar no mesmo preço da máxima do candle um, é considerado rompimento?"
+
+Não. Para ser considerado rompimento, precisa fechar acima ou abaixo — não pode ser igual. Se o valor de fechamento do candle for igual à máxima ou à mínima da sua paridade, consideramos que aquele candle não cumpriu a sua obrigação.
+
+### O Propósito da Aula
+
+"A função do candle é só para ver a tendência?"
+
+Sim. O objetivo desta aula é mostrar exclusivamente a obrigação de cada candle. Não estou explicando onde entrar ou sair da operação, apenas o que cada candle precisa fazer. Diante do gráfico, você deve saber: qual candle estou analisando, qual é sua obrigação e o que ele não pode fazer de jeito nenhum.
+
+A obrigação dos candles é a base do nosso operacional. As entradas das operações levam em conta o contexto do mercado, as obrigações dos candles, as regiões da Fibonacci e os pontos de parada do gráfico. Portanto, vocês precisam aprender bastante coisa antes de falarmos sobre onde comprar e onde vender no gráfico. Cada conteúdo citado irá compor o nosso operacional para que vocês consigam aplicar ele na prática com maior assertividade, sabendo o que estão fazendo.
+
+### Falha no Rompimento e Mudança de Tendência
+
+Chega um momento em que o mercado não consegue mais cumprir suas obrigações. Ou seja, temos uma falha na Regra de Paridade dos Candles. Vamos supor que estamos em uma tendência de alta, e o candle que está trabalhando é o candle de número 8. Sua obrigação, sendo um candle par, é fechar acima do candle seis. Se ele cumpre isso, ótimo. Digamos que ele cumpriu essa obrigação, e rompeu a máxima do candle 6.
+
+Agora, vamos ao candle 9, que é ímpar. Ele tem a obrigação de romper a máxima do candle 7. Se o candle 9 fecha abaixo da máxima do candle 7, ele não conseguiu cumprir a sua obrigação. Nesse momento, temos uma Falha de Rompimento ou Falha na Regra de Paridade.
+
+Sempre que acontece uma Falha na Regra de Paridade, o quarto candle possui a obrigação de fazer o movimento contrário. Se estávamos em uma tendência de alta e o candle 9 (terceiro candle) não conseguiu romper o candle 7 (primeiro candle). O candle 10 (quarto candle) possui a obrigação a romper a mínima anterior. Ou seja, o quarto candle possui a obrigação de fazer o movimento oposto da tendência atual, fechando abaixo da mínima do candle 9 (terceiro candle).
+
+Nesse momento, temos duas situações possíveis para o candle 10:
+
+- Se o candle 10 (quarto candle) fechar abaixo da mínima do candle 9, realizando assim o rompimento da mínima anterior. Ele se torna o primeiro candle, o candle que realizou o rompimento e o nosso ponto de início da análise. Agora, o candle 11 se torna o segundo candle não possuindo uma obrigação ainda definida, e o candle 12 se torna o terceiro candle, com a obrigação de romper o candle 10 (primeiro candle), de acordo com a Regra de Paridade.
+
+- Se o candle 10 (quarto candle) não fechar abaixo da mínima do candle 9, ou seja, não realizando a sua obrigação de romper a mínima anterior, a Regra de Paridade dos Candles é suspensa. Agora, o candle 11 é obrigado a romper a máxima do candle 10. Se não conseguir, o candle 12 é obrigado a romper a mínima do candle 11. Se não conseguir, o candle 13 é obrigado a romper a máxima do 12. E assim sucessivamente até que haja um rompimento de máxima ou mínima.
+
+Ou seja, quando o candle 4 da análise não consegue cumprir sua obrigação de fazer o movimento contrário, o próximo candle possui a obrigação de romper o candle 4 no sentido inverso da obrigação dele. Se a obrigação do candle 4 era fazer movimento contrário e romper a mínima do candle anterior. A obrigação do candle 5 será de romper a máxima do candle 4. Com isso, a obrigação dos próximos candles será de romper a máxima ou a mínima de forma alternada, até que aconteça um rompimento.
+
+Exemplo prático:
+
+- Candle 1 faz movimento de alta;
+- Candle 2 é neutro;
+- Candle 3 é obrigado a romper a máxima do candle 1, mas falha;
+- Candle 4 é obrigado a fazer movimento contrário, romper mínima do candle 3, mas falha;
+- Candle 5 é obrigado a fazer movimento contrário, romper máxima do candle 4, mas falha;
+- Candle 6 é obrigado a fazer movimento contrário, romper mínima do candle 5, mas falha;
+- Candle 7 é obrigado a fazer movimento contrário, romper máxima do candle 6, mas falha;
+- Candle 8 é obrigado a fazer movimento contrário, romper mínima do candle 7, mas falha;
+- Candle 9 é obrigado a fazer movimento contrário, romper máxima do candle 8, mas falha;
+- Candle 10 é obrigado a fazer movimento contrário, romper mínima do candle 9, mas falha;
+- ...
+
+Quando o quarto candle não cumpre a obrigação de fazer o movimento contrário, deixamos de analisar a Regra de Paridade dos Candles e passamos a analisar a Regra de Movimento Contrário dos Candles. 
+
+Seguindo o exemplo em uma tendência de alta, após a falha de rompimento, o candle 4 é obrigado a fazer o movimento contrário, ou seja, fechar abaixo da mínima do candle 3. Se ele não conseguir romper a mínima do candle 3, o candle 5 é obrigado a romper a máxima do candle 4. Se ele não conseguir, o candle 6 é obrigado a romper a mínima do candle 5. E assim, sucessivamente. Por isso, chamamos isso de Regra de Movimento Contrário.
+
+Exemplificando uma tendência de baixa, após a falha de rompimento, o candle 4 é obrigado a fazer o movimento contrário, ou seja, fechar acima da máxima do candle 3. Se ele não conseguir romper a máxima do candle 3, o candle 5 é obrigado a romper a mínima do candle 4. Se ele não conseguir, o candle 6 é obrigado a romper a máxima do candle 5. E assim sucessivamente até que um novo rompimento seja realizado para algum dos lados.
+
+A Regra de Paridade dos Candles só irá ser válida para a nossa análise novamente, após o rompimento de máxima ou mínima acontecer.
+
+### Reversão e Retorno à Estrutura
+
+Portanto, ao identificar a falha de rompimento, entendemos que houve quebra na estrutura e há grande chance de reversão. A retomada da estrutura depende do novo rompimento no sentido contrário. Se acontecer, voltamos ao ciclo de par com par e ímpar com ímpar, respeitando as obrigações correspondentes a cada candle.
+
+Essa dinâmica é fundamental para interpretar corretamente o comportamento do preço e agir com precisão dentro da metodologia candle a candle.
+
+### Validação de Mínimas, Máximas e Paridades
+
+"Vamos supor que a mínima do candle nove fosse um pouquinho mais baixa do que a mínima do candle oito, e o candle dez não rompesse a mínima do nove, mas rompesse a do oito. Nesse caso, o candle onze teria que manter a paridade ou mudaria algo?"
+
+Não cumpriu com a obrigação. O candle dez, como quarto candle, é obrigado a romper a mínima anterior — a do nove, que é o último candle antes dele. Se ele rompe apenas a mínima do oito, mas não do nove, não cumpriu sua obrigação. Nesse caso, o mercado tende a entrar em lateralização. Se o candle dez não rompe a mínima do nove, o candle onze será obrigado a fazer o movimento contrário — ou seja, romper a máxima.
+
+Se a obrigação não é cumprida, o mercado perde sua estrutura. Romper mínimas ou máximas é o que mantém a tendência ativa.
+
+### Influência do Candle Dois e Interpretação de Expectativa
+
+"O candle um é determinante para prever se o três vai subir ou descer? Se o corpo do candle um fechar próximo da máxima, espera-se alta. Se fechar próximo da mínima, o três tende a cair?"
+
+Como estamos partindo de uma análise do zero, ou seja, sem outros candles à esquerda do candle 1, a obrigação do candle 3, de acordo com a Regra da Paridade dos Candles é romper o candle 1. Porém, o candle 3 precisa romper o candle 1 no sentido da tendência do candle 1. 
+
+Portanto, se o candle 1 for de alta, o candle 3 possui a obrigação de romper a máxima do candle 1. Se o candle 1 for de baixa, o candle 3 possui a obrigação de romper a mínima do candle 1. A Regra de Paridade dos Candles define que par rompe par, ímpar rompe ímpar, mas sempre a favor da movimentação do candle 1.
+
+O fechamento do candle 2 só é importante se houverem candles à esquerda do candle 1. Nesse caso, precisaremos olhar o contexto das barras anteriores. Pois, se houver rompimento confirmado, o candle 2 possui a obrigação de fechar acima desse rompimento. Caso contrário, ele irá fazer uma negação, que veremos mais a frente.
+
+Em resumo, quando não temos candles à esquerda do candle 1, ou seja, ele é o primeiro candle absoluto, iniciamos a nossa análise a partir daí. Se houver outros candles à esquerda do candle 1, ou seja, ele não ser o primeiro candle absoluto do gráfico, o candle 2 é na verdade o candle 3, que possui uma obrigação definida pela Regra de Paridade ou Movimento Contrário, em relação ao contexto.
+
+### Conceito de Negação e Alvo da Negação
+
+Considerando um novo exemplo, numa tendência de alta, com a seguinte formação: Candle 5 rompeu a máxima do candle 4, o candle 6 rompeu a máxima do candle 5, o candle 7 rompeu a máxima do candle 6, e estamos analisando o candle 8.
+
+Independente dos rompimentos de máximas sucessivas, realizadas pelos candles anteriores, a obrigação do candle 8 permanece igual, de acordo com a Regra das Paridades dos Candles. Portanto, a obrigação do candle 8, que é par, é de romper a máxima do candle 6. Ou seja, o candle 8 precisa fechar acima da máxima do candle 6 para que a tendência de alta continue existindo. 
+
+Porém, se o candle 8 não cumpre com a obrigação de fechar acima da máxima do candle 6, e ainda por cima fecha abaixo da última máxima rompida anteriormente, ou seja, ele fecha abaixo da máxima do candle 6 que foi rompida pelo candle 7, ele está negando o movimento de alta.
+
+Dizemos no nosso operacional que ele negou a máxima do candle 6, ou devolveu o rompimento (que havia sido realizado pelo candle 7). Nesse exemplo, marcamos a máxima do candle 6 com uma linha horizontal e identificamos ela como uma negação no gráfico. 
+
+A negação de uma máxima significa mudança de comportamento no preço. É como se o preço estivesse dizendo pra gente: "A partir desse ponto, eu não quero mais subir. Agora, a minha probabilidade maior é fazer uma correção." 
+
+O inverso também é válido para a negação de uma mínima anteriormente rompida. É como se o preço estivesse dizendo pra gente: "A partir desse ponto, eu não quero mais descer. Agora, a minha probabilidade maior é fazer uma correção." 
+
+Conceitualmente, para existir uma negação, seja ela de máxima ou mínima, é obrigatório que antes tenha existido um rompimento. A máxima ou mínima só podem ser negadas, pois foram rompidas em movimentos anteriores. Se não existe rompimento anterior, não existe negação.
+
+O gráfico nos "fala" quando ocorre negação. O candle sete rompe a máxima do candle seis. O candle 8 deveria confirmar essa força, cumprindo a Regra de Paridade, mas não faz isso. Ao invés disso, fecha abaixo da máxima rompida. Isso sinaliza: "não quero mais subir".
+
+Esse fechamento abaixo da última máxima rompida representa devolução ou negação. A partir desse momento, o mercado tende a buscar regiões mais baixas — geralmente a região de 50% do movimento anterior.
+
+É importante ter isso em mente. O alvo de uma negação é sempre o 50% do movimento anterior. Utilizando a Fibonacci, que iremos aprender mais pra frente, conseguiremos determinar exatamente onde é essa região e analisar o contexto do mercado.
+
+
+### Negação, Obrigações e Início da Contagem
+
+A partir do momento que ocorre a negação, a contagem de par com par ou ímpar com ímpar é zerada. O candle que nega se torna o primeiro candle da nova contagem. Todos os candles anteriores são desconsiderados, e o foco passa a ser somente a partir da negação. Portanto, o candle que realizou a negação se torna o candle 1.
+
+Nesse caso, por ter havido a falha de rompimento e uma negação no gráfico. O candle 2, que seria um candle neutro, passa a ter uma obrigação definida. Agora, o candle 2 tem a obrigação de respeitar a negação. Ou seja, o candle 2 não pode romper a negação para que o movimento de correção continue existindo.
+
+Se o candle 2 desnegar ou devolver a negação, a Regra da Paridade é suspensa e o candle 3 é obrigado a romper o candle 2 para dar continuidade no movimento da desnegação. Se isso não acontecer, o próximo candle é obrigado a romper o anterior no sentido contrário, até que um rompimento para um dos lados aconteça e a Regra da Paridade volte.
+
+Vamos aos exemplos práticos para ficar mais fácil de entender as obrigações quando envolve negação, os cenários possíveis e qual deve ser a nossa análise, diante desse operacional.
+
+Exemplo prático, considerando uma tendência de baixa:
+
+- O candle 23 rompe a mínima do candle 22 (lambuja, pois sua obrigação era apenas fechar abaixo da mínima do 21);
+- O candle 24 deveria fechar abaixo da mínima do candle 22 (Regra da Paridade);
+- Porém, o candle 24 fecha acima da mínima do candle 22. Além de não cumprir com a obrigação, ele negou uma mínima rompida anteriormente;
+- A mínima do candle 22 se torna uma negação ou devolução;
+- O candle 24, por ter feito a negação, zera a Regra da Paridade e se torna o primeiro candle da nossa análise;
+- O candle 25, se torna o segundo candle da nossa análise. Porém, ao invés de ser neutro, ele possui uma obrigação.
+- O candle 25 é obrigado a fechar acima da negação. Com isso, temos duas situações possíveis:
+	- Se o candle 25 fechar acima da negação, a Regra da Paridade está mantida e o candle 26 precisa fechar acima do candle 24 que é o candle par anterior.
+	- Se o candle 25 fechar abaixo da negação, dizemos que o candle 25 desnegou ou devolveu a negação do candle 22. Nesse caso, a Regra da Paridade está suspensa. Portanto, o candle 26 precisa fechar abaixo da mínima do candle 25 para dar continuidade no movimento. Se ele não romper o candle 25, o candle 27 é obrigado a romper a máxima do candle 26, e assim sucessivamente, até que um novo rompimento para um dos lados reinicie a Regra da Paridade.
+
+
+Exemplo prático, considerando uma tendência de alta:
+
+- O candle 23 rompe a máxima do candle 22 (lambuja, pois sua obrigação era apenas fechar acima da máxima do 21);
+- O candle 24 deveria fechar acima da máxima do candle 22 (Regra da Paridade);
+- Porém, o candle 24 fecha abaixo da máxima do candle 22. Além de não cumprir com a obrigação, ele negou uma máxima rompida anteriormente;
+- A máxima do candle 22 se torna uma negação ou devolução;
+- O candle 24, por ter feito a negação, zera a Regra da Paridade e se torna o primeiro candle da nossa análise;
+- O candle 25, se torna o segundo candle da nossa análise. Porém, ao invés de ser neutro, ele possui uma obrigação definida.
+- O candle 25 é obrigado a fechar abaixo da negação para continuar o movimento de correção. Com isso, temos duas situações possíveis:
+	- Se o candle 25 fechar abaixo da negação, a Regra da Paridade está mantida e o candle 26 precisa fechar abaixo do candle 24 que é o candle par anterior.
+	- Se o candle 25 fechar acima da negação, dizemos que o candle 25 desnegou ou devolveu a negação do candle 22. Nesse caso, a Regra da Paridade está suspensa. Portanto, o candle 26 precisa fechar acima da máxima candle 25, para dar continuidade no movimento. Se ele não romper o candle 25, o candle 27 é obrigado a romper a mínima do candle 26, e assim sucessivamente, até que um novo rompimento para um dos lados reinicie a Regra da Paridade.
+
+### Rompimento e Regras Fundamentais da Negação 
+
+Só existe negação se houver rompimento anterior. A negação ocorre quando, após romper uma máxima ou mínima, o candle seguinte fecha abaixo da máxima ou acima da mínima rompida — demonstrando que o mercado rejeita aquele rompimento.
+
+A partir da negação, a contagem reinicia. O candle que nega se torna o primeiro da nova estrutura. O próximo tem a obrigação de respeitar a negação, e o terceiro será obrigado a cumprir com a nova direção indicada (rompimento de mínima ou máxima).
+
+Regras Fundamentais: 
+
+- O candle que nega se torna o primeiro candle.
+    
+- O candle seguinte é obrigado a respeitar a negação para continuar o movimento de correção.
+    
+- O terceiro candle após a negação é obrigado a romper o primeiro.
+    
+- Se não romper, a obrigação do quarto candle é de fazer movimento contrário. Rompendo o terceiro candle no sentido inverso à obrigação dele.
+	
+
+Negou? Então, o alvo da negação é sempre a região de 50% do movimento anterior. Se o preço retorna a essa região, o candle seguinte deve dar continuidade ao movimento, rompendo o seu anterior, como veremos abaixo. 
+
+### Região de 50%: Sem Paridade
+
+A ferramenta de Fibonacci, em especial a retração, é a ferramenta mais importante de todo o nosso operacional. Nosso operacional é baseado nos movimentos da Fibo e suas regiões. Topo, fundo e 50% dos movimentos.
+
+Chamamos de região de 50% da Fibonacci a área de retração compreendida entre o 38,2% e o 61,8%. Portanto, região de 50% do movimento não é apenas a linha exata do 50%, mas sim a zona compreendida por esses níveis. Iremos estudar e conhecer melhor tudo sobre a Fibonacci dentro do nosso operacional na próxima aula. 
+
+Entraremos em mais detalhes na aula específica de Fibonacci. Porém, agora você precisa entender que dentro da região de 50% do movimento a Regra da Paridade dos Candles não se aplica. Ou seja, quando o preço chega nessa região, a Regra da Paridade deixa de existir. 
+
+Agora, a Regra de Rompimento Sucessivo passa a valer. Nessa regra, o candle tem a obrigação de romper o seu anterior, sucessivamente, na direção do movimento de correção. Se o movimento de correção é de baixa, ao chegar na região de 50%, para continuar o movimento de correção, o próximo candle tem a obrigação de romper a mínima anterior e assim, sucessivamente. Se o movimento de correção é de alta, ao chegar na região de 50%, para continuar o movimento de correção, o próximo candle tem a obrigação de romper a máxima anterior e assim, sucessivamente.
+
+Se um candle na região de 50% não conseguir romper o seu anterior para dar continuidade no movimento, a Regra de Rompimento Sucessivo deixa de ser válida. Agora, os próximos candles deverão seguir a Regra de Movimento Contrário. Portanto, quando o preço não consegue cumprir a obrigação de romper o candle anterior e dar continuidade no movimento, o próximo candle tem a obrigação de romper o anterior no sentido contrário da obrigação anterior. A cada novo candle a obrigação é alternada, até que novo rompimento aconteça.
+
+Exemplo, considerando um movimento de correção de baixa:
+
+- Candle 8 cumpriu a sua obrigação fechando abaixo do candle 6, e chegou na região de 50%;
+- Candle 9 tem a obrigação de romper a mínima do candle 8, para continuar a correção;
+	- Se ele cumpre a obrigação, e a abertura do candle 10 está dentro da região de 50%, a obrigação do candle 10 é romper a mínima do candle 9 (Regra de Rompimento Sucessivo);
+	- Se ele não cumpre a obrigação, independente de onde é a abertura do candle 10, a obrigação do candle 10 é de fazer movimento contrário e romper a máxima do candle 9 (Regra de Movimento Contrário);
+
+
+Vamos olhar esse exemplo mais completo para ficar mais claro:
+
+Estamos em uma tendência de alta, porém houve uma negação de máxima e o preço está fazendo uma correção dessa tendência primária.
+
+O candle 10 chegou na região de 50% da retração do movimento. Observe que a mínima do candle 10 não toca exatamente na linha do 50%, ela apenas ultrapassou o primeiro nível que compreende a região de 50%. Com isso, consideramos que o preço está na região de 50%.
+
+Se o preço está trabalhando na região de 50% do movimento principal, a Regra da Paridade não se aplica. Agora, o candle 11 tem a obrigação de romper a mínima do candle 10 para continuar o movimento de correção de baixa (Regra de Rompimento Sucessivo).
+
+Se o candle 11 não fechar abaixo da mínima do candle 10, o candle 12 tem a obrigação de fechar acima da máxima do candle 11. Ou seja, o candle 12 é obrigado a fazer o movimento contrário (Regra de Movimento Contrário).
+
+O que irá definir se a análise continua na Regra de Movimento Sucessivo é se o candle conseguiu romper o anterior e onde o próximo candle abriu, se dentro ou fora da região de 50%. Isso precisa ficar claro.
+
+Estamos na região de 50%:
+
+- Se o candle não rompeu o anterior, devemos aplicar a Regra de Movimento Contrário;
+- Se o candle rompeu o anterior, e o próximo candle abriu dentro da região de 50%, continuamos a aplicar a Regra de Rompimentos Sucessivos;
+- Se o candle rompeu o anterior, e o próximo candle abriu fora da região de 50%, voltamos a aplicar a Regra de Paridade.
+
+Assim, a Regra da Paridade dos Candles só irá se aplicar novamente, quando a abertura de um candle for fora da região de 50%. Considerando um exemplo qualquer, o candle 14 abriu fora da região do 50%. Agora, a Regra da Paridade volta a ser válida e a obrigação do candle 14 é romper o candle par anterior (12) no sentido da tendência dele. Se o candle 12 for um candle de alta, o candle 14 é obrigado a romper a máxima dele. Se o candle 12 for um candle de baixa, o candle 14 é obrigado a romper a mínima.
+
+### Acumulação e Lateralidade
+
+Quando o mercado falha a Regra de Paridade dos Candles, e o candle 4 não realiza o movimento ao contrário. Ou seja, ele não rompe o candle anterior no sentido oposto, dizemos que o mercado está lateral. A partir desse momento, como explicado anteriormente, o próximo candle é sempre obrigado a romper o anterior no sentido inverso da obrigação do candle anterior (Regra de Movimento Contrário dos Candles).
+
+Se o mercado ficar por alguns candles sem romper nenhuma máxima ou mínima anterior, forma-se uma zona de consolidação. A zona de acumulação pode ser entendida como um único candle que está trabalhando. É como se juntássemos todos os candles que estão formando aquela zona de acumulação em um único candle, que virá a ser o candle 1. Assim, a máxima da zona de acumulação seria a maior máxima entre os candles que formam essa zona, e a mínima da zona de acumulação seria a menor mínima entre os candles que formam essa zona. Portanto, uma zona de consolidação pode ser entendida no nosso operacional com um único candle, com máxima e mínima definidas pelos candles que formam essa zona de acumulação.
+
+A Regra de Paridade dos Candles só será válida novamente após um candle romper a máxima ou a mínima da zona de acumulação, ou lateralidade como também podemos chamar. O candle que realiza o rompimento para cima ou para baixo da zona de lateralidade se torna o candle 2, visto que o candle 1 é a junção dos candles da lateralidade. Após o rompimento da zona, o próximo candle, terceiro candle da análise, retoma a Regra de Paridade dos Candles e, portanto, possui a obrigação de fechar acima da máxima da consolidação, em uma tendência de alta, ou abaixo da mínima da consolidação, em uma tendência de baixa. 
+
+Quando o mercado fica por muitos candles sem romper nenhuma máxima ou mínima anterior, forma-se uma zona de consolidação. Ao surgir um candle que rompe essa acumulação, ele se torna o segundo candle, e o candle anterior da zona de acumulação (que teve sua maior máxima ou menor mínima rompida) se torna o primeiro.
+
+A partir desse rompimento, a contagem reinicia. O terceiro candle, agora, deve fechar acima (ou abaixo) do candle rompido — ou seja, o candle com maior máxima ou mínima que compõe a zona de lateralidade. Caso não consiga, o mercado pode retornar à lateralização.
+
+A melhor forma de lidar com rompimentos após consolidação é aguardar confirmação com o fechamento acima do último rompimento. Se houver esse fechamento, a tendência tende a se manter. Caso contrário, o preço tende a voltar à região de acúmulo.
+
+O rompimento válido deve superar todas as máximas (ou mínimas) da consolidação. Se o candle posterior não confirmar com fechamento acima do rompimento, há risco de devolução e novo período lateral.
+
+Assim, ao marcar lateralizações, deve-se observar a maior máxima e a menor mínima. O rompimento de uma dessas regiões inicia nova estrutura de tendência, com nova sequência de contagem e expectativas definidas.
+
+A acumulação não invalida a estrutura de leitura, mas exige atenção redobrada para reconhecer rompimentos reais e não falsos sinais. O candle seguinte ao rompimento da lateralidade deve mostrar força, rompendo e fechando além do ponto de rompimento.
+
+Esse conjunto de regras garante leitura disciplinada do mercado e aumenta as chances de identificar tendências reais e oportunidades de entrada com maior segurança.
+
+### Teste dos Candles
+
+É preciso que vocês entendam que toda negação e todo rompimento devem ser testados pelo mercado. Essa é uma premissa do nosso operacional. Agora, esse teste poderá acontecer imediatamente após a formação daquela negação e daquele rompimento, no candle seguinte, por exemplo, ou em vários outros candles depois.
+
+Chamamos de teste quando o preço retorna aquele valor específico da negação ou rompimento que estão sendo analisados. A partir do momento que o preço chegou no mesmo valor da negação ou do rompimento, isso é um teste no nosso operacional. O preço pode chegar no mesmo valor, exato, da negação ou do rompimento que está testando, ou até mesmo ultrapassar esse valor durante o teste. 
+
+O ato de testar a negação ou o rompimento é uma tentativa do mercado de desnegar a negação ou de negar o rompimento. Porém, isso só acontecerá se o candle fechar rompendo esses valores. Se o candle não fechar rompendo esses valores, dizemos que foi apenas um teste do preço naquele nível.
+
+Vamos ao exemplo prático, considerando uma tendência de alta, para facilitar o entendimento:
+
+- O candle 10 rompeu a máxima do candle 9 que era no valor 132.200 (lambuja);
+- O candle 11, enquanto está aberto e trabalhando, retorna até o valor da máxima rompida do candle 9, 132.200.
+- O preço do candle 11 chega a fazer 132.180, 132.170. Ou seja, valores abaixo da máxima rompida do candle 9. Isso é um teste de rompimento de máxima.
+- Se o candle 11 continua o movimento de alta, cumprindo a sua obrigação de acordo com a Regra da Paridade dos Candles, dizemos que o preço apenas testou a máxima rompida (candle 9) para continuar o seu movimento.
+- Se o candle 11 fecha abaixo da máxima rompida, ou seja, ele realiza o teste do rompimento porém consegue fechar abaixo dele, isso significa que o candle 11 acabou de negar a máxima do candle 9 que havia sido rompida (como estudamos mais acima).
+
+O princípio de teste dos candles é válido para todas as máximas e mínimas do gráfico, bem como os rompimentos e as negações que já aconteceram. Ou seja, o candle poderá testar qualquer um desses níveis a qualquer momento no gráfico.
+
+### Violinada dos Candles
+
+Enquanto um candle está aberto, trabalhando, ele pode realizar diversos testes em preços anteriores. Basicamente, um candle enquanto aberto pode testar máximas, mínimas, negações e rompimentos que aconteceram no gráfico.
+
+Quando esse candle realiza um teste de máxima ou mínima anterior, independente de ser o candle imediatamente anterior ou outro mais distante, ele pode fazer o que chamamos de violinar o preço da máxima ou mínima que está sendo testada. 
+
+Chamamos de violinar, quando o preço do candle que está trabalhando avança além daquele valor analisado, porém ele retorna e fecha respeitando esse preço. Ou seja, ele foi testar, avançou além, mas fechou respeitando aquele preço. Ele não rompeu esse valor, ele apenas violinou aquele nível analisado.
+
+Observem que nos testes e nas violinadas nós não levamos em consideração a tendência do mercado. É uma análise bem mais simples, comparando um valor fixo que será o valor de uma máxima, ou de uma mínima, ou de uma negação, ou de um rompimento específico, com o movimento que o candle que está aberto está fazendo no momento.
+
+Vamos ao exemplo prático:
+
+- O candle 17 deixou sua mínima no valor 134.890;
+- O candle 18 foi testar essa mínima, chegando a fazer a sua própria mínima no valor 134.700. Ou seja, avançando 190 pontos além da mínima do candle 17;
+- Porém, o candle 18 fechou no valor 135.000. Ou seja, ele não conseguiu romper a mínima do candle 17. Ele foi realizar o teste, avançou além daquele valor e fechou respeitando aquele nível. Portanto, o candle 18 violinou a mínima do candle 17. Isso também significa dizer que o candle 18 deixou pavio ou sombra além da mínima do candle 17.

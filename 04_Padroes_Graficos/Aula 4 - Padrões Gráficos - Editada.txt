@@ -1,0 +1,369 @@
+Aula 4 - Padrões Gráficos
+
+### Repetição e Simplicidade no Mercado
+
+Hoje a aula é sobre padrões, e quero que todos vocês entendam uma coisa essencial: o mercado é repetitivo. Eu vou repetir essa ideia hoje, amanhã, na próxima semana, no mês todo e durante toda a mentoria. Todos os dias eu vou repetir as mesmas coisas, porque o mercado também repete os mesmos comportamentos. A única diferença é onde essa repetição acontece — uma hora em um preço, depois em outro, e assim por diante. Então, para vocês identificarem essa repetição, é uma questão de memorização, como decorar a tabuada. Eu mesmo não aprendi tabuada, eu decorei. Depois fez sentido, mas na hora, eu simplesmente decorei, porque minha mãe me obrigou com umas boas chineladas.
+
+Do mesmo jeito, quero que todos vocês decorem os padrões, porque o mercado vai se tornar monótono. Vai repetir os mesmos movimentos todos os dias. E vocês têm que estar preparados para reconhecer essas repetições. E isso começa hoje.
+
+### O Papel da Fibo nos Padrões
+
+Independente do padrão que a gente vá estudar, sempre lembrem da Fibonacci. Ela vai ser sua maior aliada no operacional. Se surgir um padrão de compra, eu vou pensar em compra. Se surgir um padrão de venda, vou pensar em venda. E se surgir um padrão que depende do contexto, eu olho para a tendência. Se a tendência for de alta, prefiro comprar. Se for de baixa, prefiro vender.
+
+É possível ser consistente só com esses padrões? Sim! Se você decorar apenas um padrão, já consegue fazer as mesmas operações todos os dias, porque o mercado vai repetir o comportamento, seja no índice, no dólar, em ações, no Bitcoin, no Nasdaq, onde for. Se tem gráfico e tem candles, vai repetir.
+
+### Foque em Uma Única Coisa
+
+O segredo não é operar tudo. O segredo é operar menos. O menos é mais. Quanto mais simples e objetivo for o seu operacional, mais fácil será para você fazer o financeiro todos os dias. Simples funciona. Arroz com feijão é o que sustenta. O que quero que todos vocês façam é focar em uma única peça do operacional. Domine essa peça. Simplifique e execute. Melhor um arroz bem feito do que inventar um prato que ninguém gosta.
+
+Quando comecei meus backtests, eu nem sabia usar Fibo, nem marcar suporte e resistência. Só tinha os candles na tela. E comecei a identificar um padrão: o terceiro candle negava o primeiro. O primeiro rompia e o terceiro negava. Eu chamei isso de "preguiçoso", porque parecia que o mercado não queria continuar. Comecei a ganhar dinheiro com isso. Hoje opero outras coisas também, mas para chegar lá foi tempo de tela. Tudo começa com foco e repetição.
+
+### Exemplo Real: Foco no Simples
+
+Tava até conversando com o pessoal da sala do Futuro Trader. Tem um cara que é focado em pegar só 250 pontos por dia. Só isso. Ele não se importa com lateralização, tendência forte, nada. Ele foca nos 250 pontos e todos os dias ele pega. É isso que quero que vocês entendam: foco. Focar para aprender, para executar, para repetir.
+
+### Primeiro Padrão: Negação
+
+O primeiro padrão que vou ensinar é o padrão de **negação**, também conhecido como o antigo "preguiçoso". O que é negação? Só existe negação se houver rompimento anterior, seja de máxima ou de mínima. Após esse rompimento, se o próximo candle fechar **abaixo da máxima rompida** (em uma tendência de alta) ou **acima da mínima rompida** (em uma tendência de baixa), temos uma negação.
+
+Negou a máxima? Significa que o preço está dizendo: "não quero mais subir". E o movimento natural é começar a cair. Não quer dizer que a tendência acabou, mas que provavelmente vai buscar os 50% do movimento anterior. Negação geralmente acontece contra a tendência, e por isso, nosso alvo será sempre a região de 50%.
+
+### Tipos de Negação
+
+Existem três tipos de negação:
+
+1. **Negação Clássica**
+    
+2. **Negação Dinâmica**
+    
+3. **Negação Especial**
+    
+
+### Alvo e Contexto da Negação
+
+Sempre que houver negação, o alvo será os 50%. Negação é contra a tendência, então é natural que o preço pare nos 50% antes de possivelmente retomar a tendência original. Esse padrão funciona em qualquer tempo gráfico: M1, M5, M15, H1, diário. Mas nosso foco principal de leitura será sempre o gráfico de 5 minutos.
+
+O que acontece no micro pode indicar algo no macro, mas nem toda negação no minuto vai impactar diretamente o 5 minutos. O ideal é usar o M1 como apoio e o M5 como leitura principal. No M1 pode ter uma negação que só busca os 50% e volta a subir, então cuidado para não ser enganado.
+
+### Negação Clássica
+Vamos começar pela **negação clássica**:
+
+- Candle 1 rompe a máxima.
+    
+- Candle 2, obrigatoriamente na sequência, fecha abaixo da máxima rompida.
+    
+- Candle 3 testa a região da negação, geralmente nos 50%, e inicia o movimento ao contrário (queda).
+    
+
+Esse padrão é visual, tem um ritmo claro. O primeiro rompe, o segundo nega e o terceiro testa a negação. É simples e se repete todos os dias. Não é o padrão mais comum, mas quando aparece, paga bem. Nos backtests, vi ele pagando pelo menos 100 pontos. E geralmente, entre 9h e 12h, ele aparece de 2 a 3 vezes.
+
+Agora vamos falar sobre um tipo de negação que não tem uma sequência lógica. A negação clássica segue uma lógica: o primeiro candle rompe a máxima ou mínima anterior, o segundo candle nega esse rompimento, e o terceiro testa essa negação. Mas a partir daqui, entramos na negação dinâmica e especial, que não seguem esse padrão.
+
+### Negação Dinâmica
+
+Na negação dinâmica, não há uma sequência definida. Pode ocorrer um rompimento em um ponto do gráfico e a negação acontecer vários candles depois. Pode acontecer, por exemplo, no candle 6, com o candle 15 vindo fazer o teste dessa negação. A ordem não importa.
+
+Essa é a negação que mais acontece no gráfico, mas também é a menos visual. Por isso, sempre deixo uma linha marcada nos últimos rompimentos: seja máxima ou mínima. Isso me ajuda a identificar se houve uma negação e se está faltando o teste. Se passou muito tempo e o preço retorna para testar aquela linha, isso se configura como uma negação dinâmica.
+
+"A negação dinâmica sempre ocorre sem o teste imediato?"
+
+Sim, geralmente o teste vem só futuramente. Pode demorar vários candles até acontecer esse teste.
+
+"Como usar a Fibonacci na negação dinâmica?"
+
+Depende do movimento. Se estiver em região de topo, só penso em venda. A Fibo vai estar com nova máxima e nova mínima posicionadas para entender se é momento de operar ou não.
+
+"Basta um toque para considerar testado?"
+
+Sim. Todo rompimento e toda negação precisam ser testados. Um toque é suficiente.
+
+"Podemos deixar uma linha marcada para saber que foi uma negação?"
+
+Claro. É o que eu recomendo. Eu deixo essa linha marcada no momento do rompimento para acompanhar se o teste virá depois.
+
+### Negação Especial
+
+Agora vamos para a negação especial. Ela é semelhante à clássica, mas tem uma diferença importante. O terceiro candle, além de negar a máxima anterior, também rompe a mínima anterior. Isso indica duas informações importantes: o mercado não quer mais subir e já está ganhando força para cair.
+
+Esse tipo de negação é raro, e quando acontece, geralmente não ocorre o teste da negação. O mercado está tão forte para a venda que ele só testa o rompimento e já inicia o movimento de queda direto.
+
+"Quando acontece a especial, sempre teremos uma dinâmica depois?"
+
+Não necessariamente. Mas se a negação especial ficou sem teste e o preço volta a testá-la muito tempo depois, isso se transforma numa dinâmica. Toda negação precisa ser testada. Se isso acontecer depois de muitos candles, é uma negação dinâmica.
+
+"O candle da negação precisa ser careca?"
+
+Não, isso é apenas representação visual no desenho. Ele pode ter pavio normalmente.
+
+"Podemos considerar o pavio como "olho azul" fora da região dos 50%?"
+
+Não. O que eu chamo de "olho azul" está sempre relacionado à região dos 50%. Fora disso, analiso outros contextos, como pontos de parada.
+
+### Resumo dos Três Tipos de Negação
+
+- **Clássica**: Primeiro candle rompe, segundo nega, terceiro testa.
+    
+- **Dinâmica**: Sem sequência lógica. Rompe em um ponto, nega depois, testa bem depois.
+    
+- **Especial**: Segundo candle nega e já rompe mínima, indicando força contrária imediata. Geralmente não há teste, mas se acontecer depois, torna-se uma dinâmica.
+    
+
+Essas estruturas são padrões de mercado que se repetem todos os dias. Se você aprender a identificá-los corretamente, pode aproveitar boas oportunidades, principalmente com o uso da marcação de linha para ajudar na visualização dos rompimentos e negações.
+
+### Exemplos Práticos de Negações Dinâmicas
+
+Vou mostrar agora uma sequência de exemplos práticos de negações dinâmicas para que você entenda como elas ocorrem no gráfico. Lembre-se de que essas negações não são visuais de imediato e exigem atenção ao histórico de rompimentos e testes.
+
+A primeira negação do dia aparece no candle 14, que tem uma máxima rompida pelo candle 17. O candle 19 é quem realiza a negação, e os candles 21, 22 e 23 testam essa negação. Em todos esses testes, o mercado paga, pelo menos, 100 pontos. Isso porque temos nova mínima juntamente com nova máxima. O alvo sempre será a região dos 50%.
+
+Outro exemplo: a mínima do candle 10 foi rompida e, posteriormente, negada. O candle 25 testa essa negação e, a partir daí, o mercado realiza o movimento contrário.
+
+Mais um exemplo: a máxima do candle 48 foi rompida pelo 49. Os candles 50 e 51 se mantêm acima, e o 52 realiza a negação. O candle 53 testa essa negação e, em seguida, o mercado inicia o movimento de queda.
+
+Na mínima do candle 34, ocorre um rompimento. O candle 37 realiza a negação, e o candle 40 testa essa negação, que acontece na região dos 50%. Esse mesmo ponto, mais à frente, serve como suporte novamente, onde os candles 72 e 73 param exatamente sobre a mesma marcação. Isso confirma a força da negação dinâmica.
+
+O candle 71 tem sua mínima rompida pelo 72. O 74 realiza a negação, e o 75 testa essa negação. Mais uma vez, temos nova mínima juntamente com nova máxima, e o alvo será os 50%.
+
+Na máxima do candle 76, ocorre rompimento pelo 77. O candle 80 realiza a negação, e o 83 faz o teste da negação. Resultado: o mercado despenca.
+
+Um exemplo clássico é o fundo do candle 36, rompido pelo 90. O candle 91 nega, e o 93 testa essa negação, fazendo o mercado subir. O alvo, novamente, é a região dos 50%.
+
+### Considerações Sobre Negação Dinâmica
+
+Esse tipo de negação não é visual e, se você não estiver acompanhando os últimos rompimentos, vai se perder no gráfico. Ela acontece com bastante frequência — cerca de sete vezes ao dia. Cada uma dessas oportunidades pode pagar, no mínimo, 100 pontos.
+
+### Dúvidas Comuns dos Alunos
+
+"Esse padrão pode ser uma negação especial também?"
+
+Não. A negação especial precisa testar a negação. Se não houve teste — nem do rompimento, nem da negação — não é considerada especial. Nesse caso, prefiro classificá-la como dinâmica.
+
+"A máxima do candle 77 pode, no futuro, se tornar uma negação dinâmica?"
+
+Sim, se houver teste. Se o preço voltar para essa região e testar a máxima rompida, ela se torna uma negação dinâmica.
+
+"O candle 49 rompeu o 48?"
+
+Sim, o 49 rompeu o 48. O erro foi meu, pois disse que o rompimento foi pelo 50. Com o zoom, percebo que o 49 realmente rompeu. O 52 realizou a negação, mas faltou o teste, então desconsidere esse exemplo.
+
+"Se houver uma abertura lá embaixo e o candle 113 voltar para testar o rompimento do 102, pode ser uma negação?"
+
+Sim. Pode ser um teste da negação, dependendo da força do movimento. Na minha prática, deixo o gráfico fluir, especialmente se ainda estiver na região de 50%. Pode acontecer um GAP e o mercado já subir direto.
+
+### Negação Especial em Detalhes
+
+Na negação especial, o primeiro candle rompe uma mínima anterior, o segundo candle nega essa mínima e, além disso, rompe a máxima anterior. Isso indica mudança de direção e alta probabilidade de reversão. Quando isso acontece, é uma excelente oportunidade de alongar a operação.
+
+Esse padrão é raro, mas poderoso. Ele pode mudar completamente a direção do mercado, como aconteceu no exemplo que rompeu o topo do dia.
+
+"Nesse caso, devo esperar o teste da negação ou apenas o rompimento?"
+
+A maioria das vezes, o mercado não volta para testar a negação. Ele testa apenas o rompimento e segue em frente. Então, é isso que costumo considerar como ponto de entrada.
+
+"O padrão entre os candles 10, 11 e 12 é uma negação especial?"
+
+É uma negação, mas não se torna especial porque não houve teste do rompimento. A especial tende a mudar a direção do mercado, mas, nesse caso, faltou o teste.
+
+Outro exemplo: o candle 53 foi rompido pelo 54. O candle 55 nega e rompe a máxima anterior. O 56 testa apenas o rompimento e, a partir disso, o mercado inicia movimento de alta.
+
+"E se o candle volta e faz uma espécie de dinâmica depois?"
+
+Nesse caso, vou considerar a presença de um gatilho e traçar a Fibo a partir do novo movimento, não necessariamente da dinâmica.
+
+"Entre os candles 22 e 23, temos uma negação especial?"
+
+Não. O candle 22 rompe a máxima, e o 23 nega. Para ser especial, teria que haver o teste. Se o candle 33 testa essa região, aí sim temos uma dinâmica.
+
+"No rompimento do candle 45 sobre o 44, se o 46 e 47 não deram prosseguimento, isso é uma negação?"
+
+Não necessariamente. Se o 48 fecha acima da mínima rompida, ele está negando. A partir daí, posso começar a observar se há um movimento de negação.
+
+"No padrão do candle 25, vale a pena entrar?"
+
+Depende. Se você traçar a Fibo do início do 25 até o fim do 27, o retorno ao 50% indica que o rompimento falhou e o mercado pode buscar o fundo. Isso é uma leitura de padrão em M.
+
+As negações dinâmicas e especiais são padrões extremamente relevantes para identificar reversões e oportunidades no mercado. O mais importante é entender que todas precisam ser testadas, seja imediatamente ou no futuro. Marque os pontos de rompimento e observe se há retorno para o teste — isso vai melhorar muito sua leitura e suas entradas.
+
+### Padrão do Candle Careca
+
+Agora vamos para o próximo padrão: o candle careca. Esse é um padrão muito utilizado, mas que exige atenção porque pode ser altamente viciante. Já cheguei a fazer 27 scalps em um único dia apenas utilizando esse padrão. Multiplica isso por 30 pontos e veja o potencial. Mas, antes de operar, é fundamental entender as regras e o contexto desse candle.
+
+O candle careca é caracterizado por fechar sem pavio, ou com um pavio muito pequeno — de no máximo 30 pontos — entre o fechamento e a máxima (em candles de alta) ou entre o fechamento e a mínima (em candles de baixa).
+
+Há duas formas de identificar um candle careca:
+
+1. O fechamento e a máxima ou mínima estão exatamente no mesmo ponto.
+    
+2. A distância entre o fechamento e a máxima ou mínima é inferior a 30 pontos.
+    
+
+O que esperar após um candle careca?
+
+- O candle seguinte tende a retornar até o 50% do candle careca.
+    
+- O professor utiliza esse padrão como uma oportunidade de scalper, buscando 30 pontos.
+    
+- A entrada deve ser feita contra o fechamento do candle careca: se ele fechou positivo, busca-se uma venda; se fechou negativo, uma compra.
+    
+- A preferência é por candles que violinam a máxima ou mínima do candle careca e depois retornam para dentro do corpo, momento ideal para executar a entrada.
+    
+
+#### Melhores Regiões para Operar Candle Careca
+
+- Topo
+    
+- Fundo
+    
+- Região de 50%
+    
+
+Fora dessas regiões, o padrão pode falhar com mais frequência.
+
+#### Dúvidas Comuns sobre o Candle Careca
+
+"Muda alguma coisa o tamanho da violinada?"
+
+Quanto maior a violinada, mais forte o padrão.
+
+"Existe uma amplitude mínima para o candle?"
+
+Sim. O ideal é que o candle tenha, no mínimo, 60 pontos. Abaixo disso, o spread pode inviabilizar o trade.
+
+"Qual o tamanho do stop?"
+
+O stop é sempre na última máxima ou mínima à esquerda do candle careca.
+
+"Funciona em qualquer ativo?"
+
+Sim. Funciona em qualquer ativo com gráfico de candles, inclusive no índice, dólar, ouro, Nasdaq, Dow Jones, S&P e pares de moeda.
+
+"Funciona em qualquer tempo gráfico?"
+
+Sim, mas o recomendado é usar no gráfico de 5 minutos. Não usar no gráfico de 1 minuto para evitar ruído.
+
+"Qual a diferença entre teste e violinada?"
+
+A violinada finge que vai romper a máxima ou mínima do candle anterior, mas retorna imediatamente. O teste apenas toca uma região sem necessariamente indicar reversão.
+
+"Como evitar entradas ruins com esse padrão?"
+
+- Priorize candles com mais de 100 pontos.
+    
+- Evite regiões fora do 50%, topo ou fundo.
+    
+- Aguarde a violinada antes de entrar.
+    
+
+"É possível operar só com esse padrão?"
+
+Sim. Ele ocorre diversas vezes ao dia e pode entregar bons resultados com disciplina e foco em scalper.
+
+"O que fazer se houver violada mas o contexto for de negação de mínima?"
+
+Evite entrar contra o contexto. Mesmo que haja violada, é preferível respeitar a leitura de contexto do mercado. 
+
+### Padrão do Candle Gigante
+
+O candle gigante é um padrão que identifiquei após muito estudo e observação da frequência de movimentos do índice. De forma geral, o mercado do índice costuma se movimentar entre 150 a 350 pontos entre a máxima e a mínima de um candle. Quando um candle ultrapassa os 500 pontos entre máxima e mínima, considero esse um _candle gigante_.
+
+Ao identificar esse tipo de candle, minha estratégia é operar contra o movimento dele. Se o candle gigante for de alta, procuro vendas; se for de baixa, procuro compras. O alvo é sempre a região dos 50% da pernada. A entrada, no entanto, depende de alguns fatores adicionais.
+
+### Requisitos para Operar o Candle Gigante
+
+- O candle precisa ter mais de 500 pontos entre máxima e mínima.
+    
+- O padrão só é válido no gráfico de 5 minutos.
+    
+- A entrada só é feita se houver um sinal claro em até três candles após o fechamento do candle gigante.
+    
+- O sinal pode ser uma negação no gráfico de 1 minuto, uma violinada ou outro indicativo de reversão.
+    
+- Dou preferência a operações em regiões de topo, fundo, 50% da Fibo, suporte ou resistência.
+    
+
+Se em até três candles não houver nenhum sinal, desconsidero completamente o candle gigante para entrada.
+
+### Lógica por Trás do Padrão
+
+A lógica desse padrão está na atuação dos grandes players. Quando ocorre um movimento muito forte e rápido, esses players que já estavam posicionados fazem preço médio para tentar sair da operação, no mínimo, no zero a zero. O candle gigante representa um excesso, e a expectativa é que o preço volte à média, especialmente à região dos 50% da pernada anterior.
+
+### Exemplos Práticos
+
+- Um candle com 545 pontos, seguido de nova máxima e nova mínima, retorna à região dos 50%: entrada de venda e ganho rápido de 230 pontos.
+    
+- Candle 2, com 630 pontos, rompendo topo: entrada comprada com alvo em 315 pontos.
+    
+- Candle 9, com 550 pontos, indicativo de fundo duplo: entrada contra o movimento com alvo em 50% da pernada.
+    
+
+### Critérios para Cancelar a Entrada
+
+- Se o candle gigante estiver abaixo da região de 50% e o stop ficar muito caro.
+    
+- Se em até três candles após o gigante não houver sinal de entrada.
+    
+- Se houver vários candles gigantes seguidos, priorizo o último candle e observo possível formação de topos ou fundos.
+    
+
+### Indicador de Candle Gigante
+
+Uso um indicador visual que marca candles com mais de 500 pontos com um “+”. Isso facilita a identificação e agiliza a tomada de decisão. Infelizmente, o indicador é exclusivo da plataforma Ninja Trader e não está disponível para outras como o NASDAQ.
+
+### Dúvidas Frequentes
+
+"O candle gigante pode ser operado durante notícia ou Payroll?" Sim, inclusive o candle 7 no dia do Payroll gerou uma excelente entrada de venda que retornou rapidamente para os 50%.
+
+"O candle 72 é gigante?" Não. Mesmo com 495 pontos, ele não alcança o limite de 500 pontos. Candle gigante precisa obrigatoriamente ter mais de 500 pontos.
+
+Esse é um padrão extremamente lucrativo quando bem executado. Ele exige rapidez e leitura de contexto, mas oferece ganhos rápidos e expressivos. Ao identificar um candle gigante, minha atenção redobra. Com o tempo, você vai identificar esses candles com facilidade e operar com segurança.
+
+Sempre lembre: candle gigante é para operar contra. O alvo é 50% do candle gigante. E a entrada precisa de confirmação em até três candles posteriores.
+
+### Padrão de Quatro Candles
+
+Vi que muitos de vocês têm dúvida sobre o padrão de quatro candles. É um padrão simples na teoria, mas na prática gera bastante confusão. Então vamos destrinchar isso aqui com calma.
+
+Esse padrão precisa acontecer em regiões importantes: topo, fundo ou região de 50%. Quanto mais ele se formar nessas regiões, melhor. O que caracteriza esse padrão? O terceiro candle não cumpre a obrigação dele. Se o rompimento anterior foi de candle ímpar, o terceiro, sendo par, deve romper a máxima do primeiro. Se ele falha nisso, o quarto candle tende a fazer o movimento contrário.
+
+Os alvos, normalmente, são nas regiões de 50%. Se o padrão aparece em um topo, busco o alvo na retração. Se aparece em um fundo, busco o topo da perna como alvo.
+
+### Detalhamento do Padrão
+
+A forma mais comum desse padrão ocorrer é quando o terceiro candle violina a máxima ou mínima dos candles anteriores, e o quarto candle testa a máxima ou mínima do primeiro candle. A melhor configuração é quando o quarto candle violina todas as máximas ou mínimas anteriores. Isso demonstra força contrária clara.
+
+Se o mercado está em tendência de alta e o terceiro candle não rompe a máxima do primeiro, o quarto tende a fazer o movimento contrário — geralmente rompendo a mínima anterior. É nesse rompimento que encontramos a entrada.
+
+A entrada deve ser feita no teste da máxima ou mínima do primeiro candle. Dou preferência quando há violinada, porque isso mostra tentativa frustrada do mercado de continuar o movimento anterior.
+
+### Dúvidas Frequentes dos Alunos
+
+"A entrada é feita no próprio quarto candle?"
+
+Sim, a entrada acontece no quarto candle, mas não é de qualquer forma. Ele precisa testar — e, preferencialmente, violinar — o primeiro candle. Se isso acontecer, é ali que executo a entrada.
+
+"Se tiver mais de quatro candles, ainda é válido?"
+
+Se houver mais de quatro candles e o quarto candle não rompeu a mínima anterior, o padrão perde força. O mercado pode estar lateralizando. O terceiro candle tem a obrigação de romper. Se ele não rompe e o quarto também falha, o padrão se desconfigura.
+
+"O padrão se aplica mesmo na região de 50%, onde não há mais paridade?"
+
+Sim, ainda é válido. Mas, na região de 50%, eu sou mais criterioso. Dou preferência para que o quarto candle violine. Se não fizer isso, prefiro ficar de fora.
+
+### Exemplos Explicados em Aula
+
+Vou trazer aqui uma sequência de exemplos, todos explicados com a mesma estrutura para facilitar sua assimilação:
+
+- O candle 44 não rompeu a máxima do candle 42, como era sua obrigação. O candle 45 então testou essa máxima e caiu, com o alvo sendo a região de 50%.
+    
+- O candle 7 não rompeu a máxima do candle 5. O candle 8 testou a máxima do candle 5 e iniciou o movimento de queda. Como estávamos na região de 50%, o alvo era o fundo.
+    
+- O candle 51 não rompeu a máxima do 49. O candle 52 testou essa máxima e o mercado caiu. Mais uma vez, padrão de quatro candles bem claro.
+    
+- O candle 21 violinou a mínima do candle 19, que estava na região de 50%. O candle 22 testou essa mínima e ofereceu uma boa oportunidade de compra.
+    
+- Em outro ponto, uma sequência mostrou o terceiro candle violinar todas as máximas e o quarto candle testar a máxima do primeiro. Mesmo sem romper, demonstrou força contrária. Com a abertura testando para cima e voltando, esse foi um ponto ideal de entrada.
+    
+
+Esse padrão é simples, mas poderoso quando aparece nas regiões certas. Se o quarto candle não romper a mínima anterior, o padrão falha. Se há mais candles sem rompimento, entramos em lateralização. O segredo está em entender a obrigação de cada candle dentro do padrão e respeitar as regiões de atuação.
+
+Essa é mais uma peça do quebra-cabeça que estamos montando desde o início da mentoria. Já vimos a obrigação dos candles, depois falamos de Fibo, passamos pelos suportes e resistências, e agora esse padrão entra para complementar sua leitura de mercado. Se você entender bem, já tem uma boa base para montar sua estratégia.

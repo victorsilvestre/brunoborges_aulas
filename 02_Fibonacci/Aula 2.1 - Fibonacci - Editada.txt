@@ -1,0 +1,312 @@
+### Introdução ao Conceito de Gatilho
+
+Antes de falar sobre Fibonacci, eu preciso explicar o que é gatilho. Todo mundo aqui sabe o que é gatilho? Se todo mundo souber, eu pulo essa parte. Mas se não souberem, eu vou passar igual a um rolo compressor.
+
+Então vamos lá: o que é gatilho? Eu não estou falando baseado em teoria de livro, não. Eu sou só mais um participante nesse jogo do mercado, não sou o dono da verdade. Mas, dentro da minha experiência, eu acredito que gatilho podem ser algumas coisas:
+
+- Um candle que reverte o movimento anterior;
+- Um candle que tenta reverter o movimento anterior;
+- Um candle que faz mínima mais baixa numa sequência de candles de alta;
+- Um candle que faz máxima mais alta numa sequência de candles de baixa;
+- Um candle que rompe outro candle no sentido contrário do movimento.
+
+Digamos que o candle 1, 2 e 3 são candles de alta. O candle 4 acaba formando um candle de baixa. De acordo com a primeira hipótese, o candle 4 reverteu o movimento anterior. Portanto, o candle 4 é considerado um gatilho no nosso operacional.
+
+Digamos que o candle 5, 6 e 7 são candles de alta. O candle 8 tenta romper a mínima do candle 7, porém ele não consegue. Além disso, o candle 8 ainda tenta romper a máxima do candle 7, mas também não consegue. Ou seja, o candle 4 tentou reverter o movimento, mas não conseguiu e acabou deixando pavio para cima e para baixo. Portanto, o candle 4 é considerado um gatilho no nosso operacional. 
+
+Observe que não estamos analisando as obrigações dos candles nesse momento. Estamos apenas conceituando o que são os gatilhos para que possamos agregar eles na nossa leitura de contexto.
+
+Assim, gatilho será todo candle com cor diferente do movimento anterior, mas também aqueles candles que deixarem pavio significativo para cima e para baixo. Um pavio significativo acontece quando a soma da amplitude dos dois pavios é maior que amplitude do seu corpo.
+
+Exemplo, considerando as informações de um candle:
+
+- Abertura: 80
+- Fechamento: 100
+- Máxima: 140
+- Mínima: 50
+
+Nesse exemplo, teríamos:
+
+- Amplitude do pavio de baixa do candle: 30
+- Amplitude do pavio de alta do candle: 40
+- Amplitude do corpo do candle: 20
+
+Assim, a soma da amplitude dos dois pavios que é 70 (30+40) é maior que a amplitude do corpo do candle 20 (100-80). Portanto, pela segunda definição, o candle 9 é considerado um gatilho. Na análise de amplitudes, não precisamos levar em conta se o candle é de alta ou de baixa, apenas considerar a amplitude dos pavios e do corpo do candle.
+
+Observação: Aplicando o nosso operacional no índice, se a amplitude de cada pavio do candle for superior a 50 pontos, já podemos considerar esse candle como gatilho, independente da amplitude do corpo.
+
+Algumas pessoas confundem quais candles são gatilhos. Nós aprendemos as possibilidades e quais configurações indicam que aquele candle é gatilho. Mas, pra reforçar e deixar claro, candle que apenas cumpre sua obrigação rompendo máxima, por exemplo, não é gatilho.
+
+### Exemplos Visuais de Gatilho
+
+Vamos imaginar: o mercado está subindo e aparece um candle de cor diferente, por exemplo, vermelho. Isso é gatilho. Por quê? Porque ele tenta reverter a tendência. Eu não estou dizendo que ele reverteu, mas ele tentou.
+
+Se você tem uma sequência de candles verdes, e de repente aparece um candle vermelho, esse candle é um gatilho porque foi o primeiro a mudar de cor e tentar reverter o movimento.
+
+Para identificar um candle gatilho, nós não precisamos fazer a análise de contexto, se houve rompimento, se houve negação, ou qualquer coisa similar. É apenas uma aplicação de uma regra para que a gente possa saber daqueles candles que estão dispostos ali, quais deles devem ser considerados como gatilho no nosso operacional.
+
+Outro exemplo: o mercado está subindo, só rompendo máximas, e de repente aparece um candle que rompe a mínima anterior. Esse candle também é um gatilho, porque ele fez uma tentativa de reversão. Ele deixou uma mínima mais baixa numa sequência de candles de alta.
+
+Tentar é diferente de reverter. A reversão só acontece de fato se houver uma mudança sustentada na tendência. A tentativa apenas indica que há uma força contrária tentando aparecer.
+
+### Aplicando no Gráfico
+
+Vamos ver alguns exemplos no gráfico do dia. Tivemos uma sequência de queda, e alguns candles marcaram tentativa de reversão. O candle 1 foi gatilho porque apareceu verde após vários candles vermelhos. O candle 3 foi gatilho porque tinha pavio dos dois lados. O candle 8, por exemplo, rompeu máxima e depois rompeu mínima — também é gatilho. E assim por diante.
+
+Não quero que vocês foquem em decorar quais são os candles gatilhos. Isso é só uma base para entender a próxima parte, que é a Fibonacci.
+
+### Conceito de Topo e Fundo
+
+Como identificar topo e fundo? É simples. Para ser um topo, o candle precisa ter uma máxima maior do que as máximas do candle anterior e do candle posterior. Ou seja, ele precisa ser o candle do meio, com a máxima mais alta entre os três. Para o fundo, é o inverso: ele precisa ter a mínima mais baixa entre o candle anterior e o posterior.
+
+Ou seja, o conceito de topo e o fundo requer que exista uma diferença de tamanho entre os candles vizinhos. "A maior máxima em 3 candles consecutivos" não é um topo, por exemplo. Topo precisa ser a máxima de um candle com valor maior que a máxima do seu anterior e do seu posterior. Fundo precisa ser a mínima de um candle com valor menor que a mínima do seu anterior e do seu posterior.
+
+Quando queremos identificar topo e fundo no mercado, não importa o fechamento dos candles, se houve rompimento ou negação, ou qualquer outra análise de contexto. O que importa pra gente saber se é topo ou fundo é máxima/mínima daquele candle, em relação aos candles vizinhos. 
+
+Esse é um conceito muito simples, veja o exemplo:
+
+- Candle 13 deixou máxima em 146;
+- Candle 14 deixou máxima em 157;
+- Candle 15 deixou máxima em 149.
+
+A máxima do candle 14 é maior que a máxima do candle anterior e posterior, portanto a máxima do candle 14 é um topo.
+
+- Candle 67 deixou mínima em 345;
+- Candle 68 deixou máxima em 340;
+- Candle 69 deixou máxima em 356.
+
+A mínima do candle 68 é menor que a mínima do candle anterior e posterior, portanto a mínima do candle 14 é um fundo.
+
+Se quiserem usar um indicador para ajudar, o Profit tem um chamado "detector de topos e fundos". Eu não gosto, mas se alguém quiser usar, é uma opção. O indicador marca os topos e fundos com T e P. Isso é só para facilitar a identificação, principalmente para posicionar a Fibonacci. Porém, esse conceito é extremamente simples, não precisa você poluir o gráfico com indicadores, basta entender o conceito e analisar os candles.
+
+### Fibonacci: Introdução e Configuração
+
+Agora sim, vamos começar a falar de Fibonacci. Muita gente vem de outras escolas ou canais no YouTube e usa Fibonacci de várias formas: 0-50-100, 0-25-50-75-100, etc. Mas se você chegou até mim, eu te peço uma coisa: confia no que eu estou ensinando.
+
+Se você mistura o que eu ensino com o que aprendeu antes, vai dar conflito. E isso vai gerar insegurança, medo, e talvez até te levar a uma entrada errada. Então foca aqui no que eu estou ensinando agora.
+
+Eu uso a ferramenta "Preço de Fibonacci". Essa ferramenta deve ser utilizada da forma padrão que já vem na plataforma: com os níveis 0%, 38,2%, 50%, 61,8% e 100%. Eu recomendo fortemente que você use exatamente assim.
+
+Reforçando o resumo que vimos na aula anterior, a retração de Fibonacci é a ferramenta mais importante de todo o nosso operacional. Nosso operacional é completamente baseado nos movimentos da Fibo e suas regiões de topo, fundo e 50% dos movimentos.
+
+Chamamos de região de 50% da Fibonacci a área de retração compreendida entre o 38,2% e o 61,8%. Portanto, região de 50% do movimento não é apenas a linha exata do 50%, mas sim a zona compreendida por esses níveis.
+
+### Minha História com a Fibonacci
+
+Quando comecei a estudar, fiz dois cursos sobre a teoria da mínima, máxima e 50%. Eu sabia que precisava usar Fibonacci, mas não entendia como nem por quê. Isso gerava um impasse. Eu não sabia por onde começar, o que fazer, nem como fazer. Os dois mentores falaram que era para usar a Fibonacci, mas não explicaram o como.
+
+Passei seis meses só usando candle a candle e aplicando Fibonacci sem entender nada. Era como estar em uma guerra com uma metralhadora sem saber destravar o gatilho ou trocar o pente. Medo, confusão, sem utilidade.
+
+Quando me senti preparado com candle a candle, fui para o gráfico. Comecei a sair positivo, mas meus trades eram curtos, só scalps. Teve um dia em que o mercado caiu mais de dois mil pontos e eu peguei trinta. E não tive outra oportunidade no dia. Aí percebi: tem algo errado.
+
+Comecei a rever os gráficos. Onde entrei? Por que saí? A resposta era sempre a mesma: saí porque não cumpriu o X que eu esperava. Mas eu não entendia o que era esse X.
+
+Até que um dia, assistindo ao YouTube, ouvi um cara falando sobre o gráfico de 60 minutos. Foi minha virada de chave. Minha leitura de candle já era boa. E o 60 minutos tem de 9 a 10 candles por dia. Se eu já sabia ler candle a candle, bastava aplicar em um gráfico maior. Pensei: vou sair do ponto A ao ponto B.
+
+Na mesma semana, vi outro vídeo simples sobre Fibonacci. Mas eu estava pronto para absorver. Antes, nos cursos, eu não estava. A culpa não foi dos cursos, foi minha. Eu não estava preparado. Quando entendi o 60 minutos e logo em seguida a Fibonacci, tudo mudou.
+
+Eu não conseguia carregar um trade por 100 pontos. Era "mão de alface". Tremedeira, ansiedade, coração na boca. Mas com a aplicação da Fibonacci e a visão do gráfico maior, peguei meu primeiro trade de 800 pontos. Foi como sair de atleta de 50 metros rasos para maratonista.
+
+Isso mudou minha vida. Porque entendi a importância da ferramenta. Fibonacci me dá regiões claras de entrada e saída. A maior dificuldade de quem começa é não saber onde entra e onde sai.
+
+### Como Traçar a Fibonacci
+
+Para traçar a Fibo é importante identificar qual movimento será analisado. 
+
+- No caso de um movimento de alta, iremos traçar a Fibo da mínima para a máxima. Sendo a mínima o nível de 0% da retração e a máxima do movimento o nível de 100% da retração.
+
+- No caso de um movimento de baixa, iremos traçar a Fibo da máxima para a mínima. Sendo a máxima o nível de 0% da retração e a mínima do movimento o nível de 100% da retração.
+
+### Divisões ou Regiões da Fibonacci
+
+Dentro do nosso operacional, vamos considerar que a Fibonacci possui 3 divisões muito simples e bem definidas. Também chamamos essas divisões da Fibo como regiões da Fibo. A partir do contexto do mercado, essas divisões irão definir o que é permitido fazer naquele nível de preço. 
+
+- Divisão central: Compreendida pelas linhas de 38,2% e 61,8%, é também chamada no nosso operacional de região de 50%;
+- Divisão superior: Região da parte de cima da Fibo;
+- Divisão inferior: Região da parte de baixo da Fibo.
+
+A partir dessa separação, comecei a identificar as melhores regiões para os meus trades. Na parte inferior da Fibo, eu só pensava em comprar. Na parte superior do Fibo, eu só pensava em vender. Na região de 50% do movimento, eu analisava de onde o preço estava vindo. Se o preço estava vindo do topo da Fibo, eu pensava em comprar. Se o preço estava vindo do fundo da Fibo, eu pensava em vender. 
+
+- Se a tendência é de alta e o preço desce pra corrigir até a região de 50% da Fibo, eu buscava uma compra para entrar na tendência.
+- Se a tendência é de baixa e o preço sobe pra corrigir até a região de 50% da Fibo, eu buscava uma venda para entrar na tendência.
+
+Porém, é importante destacar que ao chegar nessa região o preço precisa mostrar pra gente que vai parar a correção para voltar a fazer o movimento da tendência. Ou seja, não é chegar lá que nós já vamos realizar operações. O que e o preço deve fazer nessa região e o que deve ter nessa região para que a gente possa entrar numa operação será ensinado mais pra frente e nas próximas aulas.
+
+As regiões da fibo dependem de qual fibo está sendo traçada. Se a fibo for de alta, a região de compra é compreendida do 0% ao 38,2% e a região de venda é compreendida do 61,8% ao 100%. Se a fibo for de baixa, a região de compra é compreendida do 61,8% ao 100% e a região de venda é compreendida do 38,2% ao 0%.
+
+Em outras palavras, podemos dizer que sempre vamos procurar por compra quando o preço estiver em valores mais baixo e sempre vamos procurar pro venda quando o preço estiver em valores mais altos. Vender nos preços maiores, comprar nos preços menores.
+
+### Alvos da Fibonacci
+
+Toda operação realizada no nosso operacional possui um alvo baseada na ferramenta de Fibonacci. É um conjunto de regrinhas que definem o movimento esperado do mercado, de acordo com as divisões da ferramenta.
+
+Sabendo que o preço se move em ondas, entendemos que ele realiza isso dentro das divisões da Fibo. Portanto, ele saí do fundo da Fibo para buscar o 50% dela, se não consegue passar, ele retorna para o fundo da Fibo. Ele sai do fundo da Fibo e ultrapassa o 50% dela, agora ele vai buscar o topo da Fibo. Se não consegue passar, ele volta para o 50%. Se não consegue passar do 50%, ele retorna para o topo.
+
+Em outras palavras, o preço se movimenta entre mínima, 50%, e máxima. Se o preço rompe o 50% pra cima, ele vai buscar a máxima. Se não rompe a máxima, volta para o 50%. Se rompe o 50% pra baixo, vai buscar o fundo. Se não romper o fundo, volta para o 50%. Se não rompe o 50%, ele retorna para onde estava.
+
+Com isso, eu comecei a entender melhor onde valia a pena operar e onde era melhor não fazer nada e aguardar um próximo movimento. Se eu quiser comprar fora da região de 50%, eu posso. Porém, o alvo será o 50%. Se eu quiser vender fora da região de 50%, eu posso. Mas, o alvo será o 50%. Se eu quiser vender no 50%, eu posso. Mas, o alvo será o fundo. Se eu quiser comprar no 50%, eu posso. Mas, o alvo será o topo.
+
+No nosso operacional, você nunca pode pensar em comprar na parte superior da Fibo e nem vender na parte inferior da Fibo. Se você perdeu a entrada ideal, não adianta forçar. O preço se move em ondas, respeitando as regiões da Fibo. Logo, logo, aparecerá uma nova oportunidade. Nunca compre onde é região de venda, nunca venda onde é região de compra.
+
+Se você não conseguiu aprender isso ainda, você precisa decorar. Faça isso se for preciso, porque é o que vai fizer o conhecimento na sua mente. Quando estudar mais, tiver mais tempo de tela, fazer os backtestes e replays de mercado, você vai começar a entender isso naturalmente. Mas enquanto isso não acontece, decore as regiões e a movimentação do preço dentro da Fibo.
+
+### Limites de Compra e Venda na Fibonacci
+
+A região onde não posso pensar em compra é justamente a parte superior da Fibo. E a região onde não posso mais pensar em venda é a parte inferior da Fibonacci. Espero que todos estejam entendidos até aqui. Se tiverem dúvidas, levanta a mãozinha que a gente responde.
+
+Até agora, estou falando apenas de teoria, teoria e mais teoria. E eu quero que todos vocês entendam que muitos de vocês caem nas pegadinhas que vou mostrar agora. Eu mesmo já caí em várias, e várias vezes.
+
+### Os Dois Tipos de Movimento: Primário e Secundário
+
+No nosso operacional, só existem dois tipos de movimento no mercado: o movimento primário (tendência) e o movimento secundário (pullback ou correção). Todo gráfico que vamos analisar será decomposto nesses dois movimentos.
+
+Se olharmos para um gráfico de 5 minutos, vamos identificar quais são os dois movimentos presentes nele. Se olharmos para um gráfico de 60 minutos, iremos fazer a mesma coisa. 
+
+Relembrando o conceito de tendência, temos que uma tendência de alta é formada por topos e fundos ascendentes, e uma tendência de baixa é formada por topos e fundos descendentes.
+
+Vamos nos basear num movimento de alta para esse exemplo. O preço gera um fundo e sobe até um topo. Ele resolve voltar, e faz uma correção no preço até a região de 50%. Considerando esse trecho a visão completa que teríamos, o movimento de alta seria a tendência primária e o movimento de correção seria a tendência secundária.
+
+Uma forma de simplificar a visão das tendências, e identificar elas de forma mais fácil no gráfico que está sendo analisado, é observar qual é o maior e menor movimento que o preço realizou daquele período que está sendo analisado. Se nesse trecho analisado, o maior movimento que o preço realizou é de alta, então a tendência primária é de alta e os movimentos de baixa são correções, tendência secundária. Se nesse trecho analisado, o maior movimento que o preço realizou é de baixa, então a tendência primária é de baixa e os movimentos de alta são correções, tendência secundária.
+
+### Cuidados com a Fibo Secundária
+
+Entendemos que as regiões da Fibo irão definir pra gente onde podemos realizar as operações e onde serão os alvos dessas operações, como vimos mais acima. Reforçando um pouco as operações dentro da fibo e seus alvos, teríamos: Se eu comprar no fundo da fibo, vou levar até os 50%. Se eu vender no topo da fibo, vou levar até os 50%. 
+
+Se eu realizar uma entrada na região de 50% da fibo, vou levar até o topo ou fundo dela, a depender do sentido que estou entrando na operação. Se eu comprei na região de 50%, vou levar até o topo. Se eu vendi na região de 50%, vou levar até o fundo.
+
+A região de 50%, portanto, se torna o alvo dessas operações. A depender do contexto do mercado e do que o preço irá fazer na região de 50%, nós podemos realizar parcial e tentar seguir com o restante dos contratos buscando alvos maiores.
+
+Digamos que estamos em uma gráfico com a tendência primária de alta. Se eu realizar uma operação de compra na região de 50%, o meu alvo é topo dessa fibo primária. Porém, precisamos ter um cuidado aqui. Se o movimento de correção gerar uma nova máxima e nova mínima, ele também tem uma Fibo própria. Ou seja, esse movimento do preço até o 50% é uma tendência secundária que possui a sua própria fibo.
+
+Ao comprar na região de 50% da fibo primária, também estamos comprando no fundo da fibo secundária. Na primeira fibo, temos um alvo maior no topo dela. Na segunda fibo, temos um alvo menor na região de 50% dela. Nós entramos nessa operação de compra para pegar o alvo maior da fibo primária, porém precisamos ter atenção ao que o preço vai fazer quando chegar no 50% da fibo secundária. 
+
+Dependendo do que o preço fizer, nós teremos que zerar a nossa operação ou realizar parcial e "pagar pra ver se vai chegar lá" segurando o restante dos contratos, sob risco do mercado não passar da região de 50% da fibo secundária e voltar para o fundo dela, onde nós realizamos a operação. Nunca, jamais e em tempo algum, o preço vindo da Fibo primária pode parar na Fibo secundária. Se isso acontecer, ele está fazendo uma falha ou quebra de fibo, e devemos ter muito cuidado e atenção nisso.
+
+### Falha ou Quebra de Fibo
+
+Quando o preço não respeita a movimentação dentro das regiões da fibo, dizemos que existe uma quebra ou falha de fibo. "A fibo quebrou" é uma frase que nós costumamos usar. 
+
+Na prática, em uma tendência primária de alta, se o preço sai da região de 50% da fibo primária, ele deve ir para a o topo. Se ele travar na região de 50% da fibo secundária, ele quebrou a fibo primária. Ou seja, não conseguiu realizar a movimentação esperada daquela fibo. 
+
+### Lateralização de Fibo
+
+Continuando com esse exemplo, se o preço parou na região de 50% da fibo secundária, ele vai buscar o fundo da fibo secundária. Porém, a nossa expectativa é que o preço ultrapasse a região de 50% da fibo primária (fundo da fibo secundária) e busque o fundo da fibo primária. 
+
+Essa é a nossa expectativa para que o mercado continue realizando grandes movimentos que darão oportunidades da gente realizar as operações. Se o preço, vindo da região de 50% da fibo secundária não ultrapassar a região de 50% da fibo primária, estaremos em uma lateralização de fibo.
+
+Lateralização de fibo é quando o preço "fica preso" dentro entre uma região da fibo primária e uma região da fibo secundária. Quando isso acontece, devemos ter cuidado com o uso da Fibonacci. Se o preço está lateral, precisamos analisar e identificar a lateralidade para que a gente não entre em operação nessa zona. É melhor aguardar o preço sair dessa consolidação, ou seja, ultrapassar alguma das regiões de 50% que estão travando o preço, para que a gente possa entrar com mais assertividade.
+
+Observe que a lateralização de fibo também pode acontecer considerando apenas uma fibo, seja ela primária ou secundária, com o preço preso entre a sua região de 50% e o topo ou fundo dessa mesma fibo. O preço faz um movimento de alta, retorna na região de 50%, e vai realizar o movimento de alta para ultrapassar o topo. Não consegue, portanto retorna ao 50% para ultrapassar e buscar o fundo. Não consegue, portanto retorna ao topo para ultrapassar e retomar o movimento de alta. E assim, sucessivamente, até que ele consiga ultrapassar essas regiões para continuar o movimento do mercado.
+
+Nas lateralizações, o indicado é realizar a venda no topo do movimento e realizar a compra no fundo do movimento. Ou seja, nas extremidades da lateralização. Isso deixará o nosso stop mais curto, com alvo no extremo oposto da lateralização. Porém, nessa aula, não estamos falando de entradas. Veremos isso em aulas mais pra frente. 
+
+Agora, o que vocês precisam entender é que apesar de ser possível fazer operações nas lateralizações do mercado, o nosso operacional é focado em movimentos maiores, que apresentam melhores oportunidades de risco/retorno. Portanto, tomem cuidado com o uso da fibo em mercado lateral, pois se você não identificar corretamente os movimentos primários e secundários, ela irá induzir você ao erro. 
+
+Depois que eu entendi as regiões de fibo, a utilização da fibo primária ou secundária no gráfica, e os alvos dessas operações, eu consegui pegar o meu primeiro trade alongando a operação. Esse foi um dos primeiros trades que eu peguei 800 pontos, bem diferente dos 30 pontos de scalps que eu fazia. Entender fibo é virada de chave. Se você entender isso aqui, não tem como voltar atrás.
+
+### Fibos Terciárias e Quartenárias Não Devem Existir
+
+Se o preço sai da mínima e vai até o topo, e depois volta para os 50% da Fibo primária, ok. A entrada está correta. Mas se ele para nos 50% da Fibo secundária e não rompe nem topo, nem fundo, ele vai entrar em lateralização.
+
+Aí começa o erro de muitos: caçar Fibo. Traça Fibo terciária, quartenária, e por aí vai. Fica buscando Fibo onde não tem mais sentido. Lembra, no nosso operacional só existem dois movimentos, portanto só devem existir duas fibos, a primária e a secundária.
+
+O mercado só trabalha com dois movimentos: primário e secundário. Qualquer Fibo que não esteja ligada a esses dois movimentos do gráfico está fora de contexto e vai te levar ao erro.
+
+Se formou uma lateralização, entendam: tudo que não romper topo ou fundo estará acumulando. O mercado vai ficar preso em um range entre essas duas fibos. E você vai ficar tomando stop se continuar caçando outras Fibos no meio desse intervalo.
+
+Enquanto o preço não ultrapassar algum desses lados, o mercado está lateral. E nesse período você deve evitar traçar novas Fibo sem necessidade.
+
+Você só vai considerar um novo movimento primário ou secundário quando houver rompimento de fundo ou topo anterior. Grava isso: 70% a 80% do operacional é Fibo. Se você dominar isso, já está muito à frente. Vai errar 20%? Vai. Mas os outros 80% te colocam em condições de consistência no mercado.
+
+### Diferentes Tempos Gráficos e Aplicação Correta da Fibo
+
+Uma dúvida comum é sobre a leitura da Fibo em diferentes tempos gráficos. Se estou operando no gráfico de cinco minutos, ele é meu gráfico referência para os movimentos primário e secundário. Sessenta minutos é outro gráfico, com outra estrutura. Não posso usar a mesma Fibo para todos os tempos. Misturar isso gera confusão.
+
+Cada tempo gráfico deve ser analisado individualmente. Se estou no gráfico de um minuto, identifico os topos e fundos ali. No gráfico de cinco minutos, traço outra Fibo. No sessenta minutos, outra. Não dá para misturar e fazer salada.
+
+O importante é entender o movimento que estou analisando no tempo gráfico em que estou operando. O gráfico maior pode mostrar um contexto diferente, e muitas vezes eu vou dar preferência ao tempo gráfico maior, como o diário ou sessenta minutos, especialmente por serem mais limpos e menos barulhentos. Porém, o nosso gráfico mãe é o 5 minutos. É nele que realizamos as nossas entradas. 
+
+Portanto, eu posso entrar numa operação no gráfico de 5 minutos e tentar alongar essa operação até os alvos da Fibo do gráfico de 60 minutos. Isso nos dará a possibilidade de pegar movimentos maiores, que podem nos dar mais retorno.
+
+Durante os movimentos, é comum observar o preço oscilando entre os 50% de diferentes tempos gráficos. Às vezes, o gráfico de sessenta minutos está no 50%, e o de cinco minutos também. Isso pode gerar lateralização. E é aí que muitos confundem reversão com simples oscilação.
+
+Eu dou preferência para o contexto maior, mas preciso sempre avaliar caso a caso. Contexto é subjetivo, e exige prática e leitura do gráfico com atenção.
+
+### Padrões de Fibonacci
+
+Diante da movimentação do preço na Fibo, caso ele não consiga romper um topo ou fundo, depois de tocar a região de 50% da fibo, existem dois padrões gráficos que podem acontecer e que vamos utilizar no nosso operacional. Chamaremos esses padrões de Padrões de Fibonacci.
+
+Imaginem que o preço sai do fundo, realizou uma máxima maior, portanto o primeiro movimento de tendência de alta. Ele começa a corrigir e retorna até a região de 50% do movimento. Ele para na região de 50% e volta em direção ao topo para ultrapassar e continuar o movimento da tendência primária de alta. Se ele não consegue romper esse topo, é possível que ele esteja formando o padrão de "M" no gráfico. Portanto, o preço pode ir buscar não mais a região de 50% desse movimento primário que já foi testada, mas agora ir além e buscar o fundo que iniciou a tendência. Por isso, um "M". Perna grande de alta, perna pequena de correção, perna pequena de tentativa de romper topo, perna grande de retorno ao fundo.
+
+Na tendência de baixa é o mesmo princípio, porém utilizamos o padrão "W". O preço sai do topo e realiza um fundo maior, configurando a tendência primária de baixa. Retorna à região de 50% num movimento de correção. Retoma a tendência até o fundo na tentativa de romper esse nível. Ao não conseguir romper, o preço forma o padrão "W" e agora a expectativa é de que ele retorne até o topo que iniciou à tendência. Por isso, um "W". Perna grande de baixa, perna pequena de correção, perna pequena de tentativa de romper o fundo, perna grande de retorno ao topo.
+
+Observe, isso é uma expectativa diante da formação do padrão. Esperamos que ele realize esse movimento maior de retornar ao topo (W) ou fundo (M), pois a maioria das vezes é isso que acontece e vamos buscar uma pontuação maior. Porém, o mercado pode não cumprir o "M ou W", não ultrapassando a região de 50% do movimento. Se isso acontecer, o mercado está lateral e preso dentro da fibo primária, e aí devemos considerar o que aprendemos sobre lateralização.
+
+Esse tipo de leitura é fundamental. Saber que o preço tende a se mover entre esses níveis me permite prever oportunidades, reversões e evitar entradas equivocadas que possuem baixa probabilidade de darem certo.
+
+Dominar essa leitura vai evitar que vocês fiquem caçando Fibo sem sentido e permitirá operar com mais clareza, disciplina e estratégia.
+
+Foi a partir daqui que eu deixei de operar só scalper e passei a buscar trades com alvos maiores. Comecei a carregar mais os trades. Isso aqui mudou o tchan da minha vida como trader: entender e aplicar o contexto da Fibonacci.
+
+Na tendência de alta, quando falha o rompimento de topo (não rompe topo), vejo grande probabilidade de formação de padrão em "M". Na tendência de baixa, quando falha o rompimento de fundo (não rompe fundo), vejo grande probabilidade de formação de padrão em "W". Eu pego vários trades com esses padrões. Isso é padrão de Fibonacci.
+
+### Três Tipos de Padrão M ou W
+
+Existem três tipos de Padrões de Fibo que formam as letras "W" ou "M", e você não precisa se desesperar para decorar, com calma tudo vai se encaixando. Eu mesmo não estava preparado quando comecei a estudar isso — veio de repente — e vocês também vão conseguir.
+
+Padrões de Fibo "M ou W"
+
+1. "M ou W" Normal: que respeita a região de 50% da Fibo secundária;
+	
+2. "M ou W" Duplo: que forma topo ou fundo duplo;
+	
+3. "M ou W" Galáctico: que rompe o topo ou fundo e nega o rompimento no candle seguinte.
+	
+
+O terceiro tipo de "M ou W", galáctico, é o que eu mais gosto. O padrão que rompe e no candle seguinte nega, é um sinal claro que não quer continuar aquele movimento primário. Nesse padrão, eu consigo pegar praticamente toda a pernada do movimento.
+
+### Posicionamento Correto da Fibonacci
+
+Chegamos à cereja do bolo: onde posicionar a Fibo corretamente.
+
+Para cada nova pernada (movimento de tendência com topo e fundo), traço uma nova Fibo. Cada vez que há uma nova máxima e nova mínima na formação dos candles, tenho uma nova Fibo. 
+
+Quando houver dois gatilhos seguidos, eu crio uma Fibo específica: **Fibo de gatilho com gatilho**. Essa Fibo deve ser priorizada nas regiões de topo, fundo ou nos 50% da pernada. Isso é fundamental.
+
+Se houver negação (de máxima ou de mínima), isso também gera nova Fibo. E, obrigatoriamente, se houver um gatilho no **meio** da pernada, eu posiciono a Fibo a partir **do último gatilho** com nova máxima e nova mínima.
+
+Portanto, dentro do nosso operacional temos 4 formas de utilizar a Fibo:
+
+1. Fibo de Pernada do Movimento: Se o movimento gerar nova máxima e nova mínima;
+2. Fibo de Gatilho com Gatilho ("Gat com Gat"): Se houverem dois gatilhos em sequência;
+3. Fibo de Negação: Se o movimento secundário realizou negação;
+4. Fibo de Candle Único: Se o mesmo candle gerar nova máxima e uma nova mínima em relação aos candles anteriores.
+
+
+Se o candle de negação deixa uma nova máxima, eu uso essa máxima e a mínima do próprio candle de negação para posicionar a Fibo. Essa Fibo é **secundária**, usada para entradas contra a tendência, com alvo nos 50% do movimento primário.
+
+Se o candle de negação **não** deixou a nova máxima, uso a máxima do candle anterior e a mínima da negação para traçar a Fibo. Sempre foco na mínima da negação para posicionamento correto da Fibo.
+
+Se um candle gera **nova máxima e nova mínima** em relação aos anteriores, isso também configura uma nova Fibo. Nesse caso, o teste nos 50% dessa nova Fibo pode ser um ponto de entrada para seguir a tendência vigente.
+
+### Movimentando a Fibonacci no Gráfico
+
+Se nós tivermos um candle gatilho entre os candles que realizaram o movimento, nós precisamos posicionar a Fibo a partir do último gatilho até o topo (alta) ou fundo (baixa) do movimento de acordo com a tendência. 
+
+Se o preço retornar na região de 50% dessa Fibo, eu vou procurar oportunidades de entrar a favor da tendência. Se o preço continuar a corrigir, eu vou procurar outro gatilho mais em baixo (alta) ou mais em cima (baixa) do movimento a depender da tendência.
+
+Ou seja, a medida que o movimento de correção avança a região de 50%, a gente vai procurando outros candles gatilhos nesse movimento primário (até chegar ao candle de topo ou fundo absoluto) para tentar buscar a próxima região de 50% que a perna de correção pode parar.
+
+Topo ou Fundo absoluto são o primeiro e o último candle do movimento. Ou seja, aquele candle que iniciou o movimento primário ou secundário e o último candle que terminou o movimento primário ou secundário.
+
+Ou seja, se existem vários gatilhos no meio da pernada, vou atualizando a Fibo conforme o preço ganha os 50% da anterior. Desço a Fibo para o último gatilho respeitado, até encontrar o ponto onde o preço segura para retomar a tendência.
+
+### Região de 50% da Fibo
+
+É muito importante vocês entenderem que a região de 50% da Fibo não é um suporte e nem uma resistência. É apenas uma região de interesse do nosso operacional. Ou seja, uma zona que iremos ficar atentos para encontrar oportunidades.
+
+Lembrem, não estamos falando do preço exato do 50% do movimento da Fibo. É uma região, aquela zona compreendida entre o 38,2% e o 61,8%. Na aula de Pontos de Paradas, vamos entender o que são suportes e resistências dentro do nosso operacional, e a partir daí, vamos começar a juntar a nossa utilização da Fibo com os suportes e resistências que consideramos. 
+
+Outra coisa, não é só o preço chegar na região de 50% da Fibo que nós iremos entrar em uma operação. Nós precisamos, obrigatoriamente, que aquela região tenha Ponto de Parada, ou Olho Azul como também chamamos.
+
+Para finalizar essa aula, um conceito que utilizamos muito é do preço "ganhar a região". Isso quer dizer que o candle, rompeu essa região, ou seja, fechou além dessa zona no gráfico.
